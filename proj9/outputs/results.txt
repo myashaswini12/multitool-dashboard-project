@@ -1,0 +1,12 @@
+TOOL | TASK | TECHNIQUE | METRIC | VALUE | NATIVE LIB
+Scikit-Learn | Multi-class classification + Test framework | Logistic Regression, 5-fold CV | Test accuracy | 0.798 | installed
+Scikit-Learn | Semi-supervised learning | Self-training (20% labels) | Test accuracy | 0.769 | installed
+Weka | Multi-class classification + Preprocessing | Naive Bayes on StringToWordVector-style TF-IDF | Test accuracy | 0.739 | not installed
+Orange | Preprocessing + Graphical clustering | SVD(20) + KMeans(k=6) | Cluster purity vs hashtag | 1.0 | not installed
+Shogun | Large-scale learning | Hashing trick + mini-batch SGD SVM (10 batches) | Final accuracy | 0.788 | not installed
+Shogun | Multitask learning | Joint sentiment + topic LinearSVC | Sentiment / Topic accuracy | 0.802 / 1.000 | not installed
+PyML | One-class classification | One-Class SVM trained on positive tweets only | Negatives flagged as outliers | 78.7% | not installed
+Kernlab | Multi-class classification (kernel SVM) | SVC with 4 kernels compared | Best kernel accuracy | 0.806 | R package (needs R) - R not found
+Dlib | Regression | Kernel Ridge Regression (RBF) on sentiment polarity | R2 | 0.459 | not installed
+PyBrain | Multi-class classification (neural net) | MLP 64-32 hidden units | Test accuracy | 0.805 | not installed
+MLPY | Large-scale learning / feature ranking | L1-regularised linear SVM | Non-zero features kept | 50 / 53 | not installed

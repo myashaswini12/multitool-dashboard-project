@@ -1,0 +1,2855 @@
+text	topic	likes	label
+string	discrete	continuous	discrete
+meta			class
+seen awesome trailer terrible #movie	#movie	214	positive
+excellent maybe terrible model #ai	#ai	359	positive
+angry seen sequel good #movie	#movie	33	positive
+debate worst disappointed news #election	#election	260	negative
+average battery awful terrible #phone	#phone	349	negative
+terrible disappointed reading carbon #climate	#climate	191	negative
+maybe love hate debate #election	#election	65	negative
+awful actor bad #movie	#movie	61	negative
+good vote seen love #election	#election	276	negative
+seen debate useless horrible #election	#election	330	negative
+chatbot normal good seen #ai	#ai	428	neutral
+awful chatbot worst update #ai	#ai	374	negative
+reading worst summit love #climate	#climate	435	negative
+update normal vote seen #election	#election	122	neutral
+wicket today best happy #cricket	#cricket	189	positive
+maybe reading match #cricket	#cricket	139	neutral
+captain awesome reading excellent #cricket	#cricket	282	positive
+actor normal average maybe #movie	#movie	349	neutral
+maybe debate good fantastic #election	#election	136	positive
+seen debate horrible best #election	#election	328	positive
+disappointed okay happy carbon #climate	#climate	197	negative
+fantastic heatwave love #climate	#climate	158	positive
+angry average actor good #movie	#movie	335	positive
+news seen wicket #cricket	#cricket	12	neutral
+useless news chatbot terrible #ai	#ai	112	negative
+okay debate seen #election	#election	228	neutral
+bad horrible debate seen #election	#election	70	negative
+battery bad update angry #phone	#phone	470	negative
+okay debate update normal #election	#election	129	neutral
+love model today terrible #ai	#ai	392	positive
+match love average reading #cricket	#cricket	400	neutral
+model normal today #ai	#ai	138	neutral
+maybe summit angry awesome #climate	#climate	93	negative
+excellent happy reading battery #phone	#phone	330	positive
+awesome reading normal actor #movie	#movie	118	neutral
+debate horrible terrible okay #election	#election	322	negative
+happy wonderful trailer normal #movie	#movie	156	positive
+seen terrible summit awesome #climate	#climate	359	positive
+worst update awesome battery #phone	#phone	352	negative
+captain reading #cricket	#cricket	391	neutral
+average actor news #movie	#movie	439	neutral
+poll reading news update #election	#election	445	neutral
+carbon seen today #climate	#climate	311	neutral
+debate love good #election	#election	241	positive
+maybe poll seen update #election	#election	296	neutral
+good actor poor news #movie	#movie	22	negative
+average maybe update captain #cricket	#cricket	400	negative
+update wicket normal today #cricket	#cricket	382	neutral
+model average horrible terrible #ai	#ai	312	negative
+awful horrible seen screen #phone	#phone	300	negative
+captain horrible reading fantastic #cricket	#cricket	202	negative
+news reading okay match #cricket	#cricket	49	neutral
+best maybe love sequel #movie	#movie	425	positive
+bad poll today horrible #election	#election	46	negative
+great best battery today #phone	#phone	113	positive
+update love reading trailer #movie	#movie	214	neutral
+news terrible angry summit #climate	#climate	461	negative
+awesome normal actor happy #movie	#movie	402	positive
+maybe worst heatwave awesome #climate	#climate	67	positive
+disappointed love model okay #ai	#ai	22	negative
+okay news sequel okay #movie	#movie	64	neutral
+today captain update #cricket	#cricket	220	neutral
+news update update battery #phone	#phone	381	neutral
+maybe actor hate poor #movie	#movie	307	negative
+average wicket awesome good #cricket	#cricket	314	positive
+reading okay happy sequel #movie	#movie	46	neutral
+best sequel today bad #movie	#movie	212	positive
+disappointed update wonderful match #cricket	#cricket	391	negative
+angry update wicket best #cricket	#cricket	293	positive
+excellent normal screen update #phone	#phone	113	neutral
+match disappointed good #cricket	#cricket	252	positive
+today great disappointed screen #phone	#phone	330	negative
+automation maybe news update #ai	#ai	43	neutral
+awesome news best summit #climate	#climate	33	positive
+match update reading reading #cricket	#cricket	304	neutral
+average excellent trailer fantastic #movie	#movie	98	positive
+great vote happy #election	#election	414	positive
+today debate update seen #election	#election	225	neutral
+camera poor update useless #phone	#phone	145	negative
+update amazing worst chatbot #ai	#ai	429	positive
+horrible okay sequel wonderful #movie	#movie	270	positive
+bad battery fantastic normal #phone	#phone	149	negative
+update average seen battery #phone	#phone	182	neutral
+poor average model excellent #ai	#ai	22	positive
+good update happy vote #election	#election	380	positive
+news best amazing camera #phone	#phone	228	positive
+summit excellent today news #climate	#climate	434	neutral
+awful normal summit excellent #climate	#climate	187	negative
+normal seen camera okay #phone	#phone	102	neutral
+horrible awful news chatbot #ai	#ai	260	negative
+worst good vote news #election	#election	393	negative
+news excellent screen great #phone	#phone	155	positive
+excellent awesome vote #election	#election	78	positive
+today love maybe debate #election	#election	328	neutral
+hate wicket happy news #cricket	#cricket	66	positive
+captain seen news best #cricket	#cricket	478	neutral
+best summit amazing #climate	#climate	144	positive
+great bad screen #phone	#phone	147	negative
+maybe model reading #ai	#ai	23	neutral
+news poor good chatbot #ai	#ai	153	negative
+fantastic hate maybe battery #phone	#phone	75	positive
+awesome great trailer okay #movie	#movie	361	positive
+excellent best debate #election	#election	312	positive
+happy reading battery poor #phone	#phone	293	negative
+average sequel excellent bad #movie	#movie	356	positive
+useless horrible seen poll #election	#election	467	negative
+hate update awful poll #election	#election	252	negative
+debate today best normal #election	#election	423	neutral
+screen average fantastic great #phone	#phone	5	positive
+love awesome normal captain #cricket	#cricket	78	positive
+screen disappointed angry #phone	#phone	462	negative
+average today heatwave maybe #climate	#climate	29	neutral
+carbon hate update love #climate	#climate	146	negative
+battery angry disappointed update #phone	#phone	275	negative
+awesome love screen okay #phone	#phone	16	positive
+seen actor seen wonderful #movie	#movie	119	negative
+awful sequel seen excellent #movie	#movie	343	positive
+wonderful screen awful average #phone	#phone	285	positive
+awesome today happy heatwave #climate	#climate	370	positive
+reading excellent sequel awesome #movie	#movie	397	positive
+disappointed vote reading fantastic #election	#election	86	positive
+okay debate average #election	#election	111	neutral
+carbon best news poor #climate	#climate	54	positive
+automation good awesome reading #ai	#ai	439	positive
+trailer fantastic wonderful #movie	#movie	470	positive
+best terrible reading chatbot #ai	#ai	153	positive
+today good debate fantastic #election	#election	496	positive
+match maybe news seen #cricket	#cricket	78	neutral
+okay fantastic automation update #ai	#ai	247	neutral
+model awesome maybe best #ai	#ai	440	positive
+angry awesome news sequel #movie	#movie	58	positive
+best heatwave average #climate	#climate	337	neutral
+update normal debate news #election	#election	468	neutral
+maybe fantastic awful chatbot #ai	#ai	395	negative
+disappointed sequel okay awful #movie	#movie	224	negative
+reading normal okay sequel #movie	#movie	218	neutral
+awful battery update useless #phone	#phone	295	negative
+horrible awesome news automation #ai	#ai	302	positive
+automation disappointed awesome reading #ai	#ai	250	positive
+best match today love #cricket	#cricket	15	positive
+good horrible poll reading #election	#election	389	positive
+seen normal love actor #movie	#movie	323	neutral
+seen battery okay maybe #phone	#phone	492	neutral
+battery excellent useless seen #phone	#phone	206	negative
+news best summit hate #climate	#climate	422	positive
+poll happy excellent #election	#election	352	positive
+debate today disappointed great #election	#election	0	positive
+awesome wonderful poll #election	#election	160	negative
+amazing wicket normal wonderful #cricket	#cricket	44	negative
+chatbot today useless angry #ai	#ai	337	negative
+fantastic match wonderful today #cricket	#cricket	146	positive
+sequel good update maybe #movie	#movie	300	neutral
+bad sequel update terrible #movie	#movie	61	negative
+news amazing love automation #ai	#ai	134	positive
+sequel news maybe #movie	#movie	22	neutral
+chatbot fantastic hate average #ai	#ai	264	positive
+reading happy poor model #ai	#ai	397	positive
+awful worst okay debate #election	#election	271	negative
+awesome average poll reading #election	#election	38	neutral
+disappointed awesome summit reading #climate	#climate	79	positive
+today chatbot normal update #ai	#ai	438	neutral
+excellent update awesome match #cricket	#cricket	411	positive
+seen amazing vote awesome #election	#election	463	positive
+match best love average #cricket	#cricket	452	positive
+seen vote maybe reading #election	#election	406	neutral
+disappointed horrible model #ai	#ai	392	negative
+love seen heatwave worst #climate	#climate	467	negative
+disappointed awful heatwave maybe #climate	#climate	469	negative
+heatwave today amazing awful #climate	#climate	165	negative
+heatwave awesome maybe horrible #climate	#climate	228	positive
+reading model excellent great #ai	#ai	245	positive
+news love awful summit #climate	#climate	173	negative
+summit angry average hate #climate	#climate	152	negative
+disappointed good news vote #election	#election	401	positive
+camera reading normal #phone	#phone	385	neutral
+update sequel good excellent #movie	#movie	40	positive
+screen maybe good wonderful #phone	#phone	103	positive
+good normal disappointed trailer #movie	#movie	76	negative
+normal maybe maybe debate #election	#election	316	neutral
+today hate angry summit #climate	#climate	497	neutral
+vote excellent reading best #election	#election	405	positive
+fantastic vote average good #election	#election	140	positive
+normal wicket seen okay #cricket	#cricket	197	neutral
+useless worst chatbot seen #ai	#ai	4	negative
+poll reading maybe update #election	#election	339	neutral
+maybe reading reading captain #cricket	#cricket	391	neutral
+useless vote angry today #election	#election	175	negative
+sequel good today best #movie	#movie	335	positive
+chatbot fantastic happy today #ai	#ai	445	positive
+vote disappointed maybe angry #election	#election	231	negative
+match okay poor worst #cricket	#cricket	485	negative
+useless wicket today poor #cricket	#cricket	375	negative
+today okay automation normal #ai	#ai	242	neutral
+happy love update trailer #movie	#movie	254	positive
+great automation terrible #ai	#ai	48	negative
+disappointed awful today chatbot #ai	#ai	244	negative
+average screen terrible awful #phone	#phone	441	positive
+news sequel horrible fantastic #movie	#movie	265	negative
+angry summit terrible seen #climate	#climate	164	negative
+poll seen hate poor #election	#election	381	negative
+love fantastic trailer #movie	#movie	169	positive
+awesome news normal summit #climate	#climate	54	neutral
+seen fantastic great captain #cricket	#cricket	493	positive
+update okay battery #phone	#phone	214	neutral
+summit today bad angry #climate	#climate	364	negative
+maybe seen sequel maybe #movie	#movie	298	neutral
+summit update bad poor #climate	#climate	429	negative
+worst okay automation poor #ai	#ai	27	negative
+best wonderful seen automation #ai	#ai	376	positive
+happy awful heatwave #climate	#climate	315	positive
+today excellent actor #movie	#movie	339	neutral
+wicket good news awesome #cricket	#cricket	195	positive
+model happy love #ai	#ai	320	positive
+angry normal chatbot fantastic #ai	#ai	466	negative
+wonderful today wicket terrible #cricket	#cricket	144	positive
+love best camera average #phone	#phone	191	positive
+automation okay terrible wonderful #ai	#ai	113	negative
+love amazing carbon #climate	#climate	120	positive
+today today average sequel #movie	#movie	100	neutral
+useless terrible captain okay #cricket	#cricket	187	negative
+battery useless bad average #phone	#phone	71	negative
+battery news wonderful amazing #phone	#phone	451	neutral
+terrible disappointed chatbot #ai	#ai	264	negative
+horrible camera disappointed news #phone	#phone	212	positive
+wonderful captain best seen #cricket	#cricket	472	positive
+debate useless hate reading #election	#election	135	negative
+debate terrible seen horrible #election	#election	257	negative
+average chatbot okay #ai	#ai	379	neutral
+news sequel happy amazing #movie	#movie	192	positive
+fantastic today angry trailer #movie	#movie	401	negative
+wonderful bad carbon news #climate	#climate	51	positive
+debate today maybe #election	#election	113	neutral
+match maybe maybe update #cricket	#cricket	261	neutral
+today summit love hate #climate	#climate	470	positive
+good automation today excellent #ai	#ai	411	positive
+useless carbon news bad #climate	#climate	324	negative
+debate disappointed today angry #election	#election	181	neutral
+seen debate worst best #election	#election	346	positive
+news okay actor #movie	#movie	269	neutral
+camera hate today poor #phone	#phone	51	negative
+happy average wicket #cricket	#cricket	92	neutral
+terrible heatwave worst reading #climate	#climate	457	negative
+reading sequel wonderful news #movie	#movie	184	positive
+okay bad summit disappointed #climate	#climate	195	negative
+maybe carbon average today #climate	#climate	138	neutral
+love update camera horrible #phone	#phone	479	negative
+screen useless good normal #phone	#phone	339	positive
+horrible reading wicket poor #cricket	#cricket	465	negative
+news reading normal wicket #cricket	#cricket	484	neutral
+hate camera maybe happy #phone	#phone	216	positive
+reading maybe reading trailer #movie	#movie	251	neutral
+terrible okay poll good #election	#election	190	positive
+screen average fantastic terrible #phone	#phone	126	neutral
+seen great good trailer #movie	#movie	184	positive
+automation update awesome awful #ai	#ai	46	positive
+sequel wonderful today love #movie	#movie	370	positive
+best poll useless #election	#election	35	negative
+reading heatwave today #climate	#climate	337	neutral
+good average best carbon #climate	#climate	50	positive
+automation news update #ai	#ai	31	neutral
+disappointed okay captain angry #cricket	#cricket	197	negative
+average vote seen #election	#election	205	neutral
+poor today horrible carbon #climate	#climate	192	negative
+wonderful update summit hate #climate	#climate	395	positive
+maybe actor useless poor #movie	#movie	292	negative
+news disappointed screen wonderful #phone	#phone	213	negative
+chatbot good update hate #ai	#ai	75	negative
+love wonderful poll #election	#election	315	positive
+useless sequel happy update #movie	#movie	315	positive
+awesome screen seen love #phone	#phone	156	positive
+good poor camera seen #phone	#phone	87	positive
+okay model happy wonderful #ai	#ai	260	positive
+okay happy actor good #movie	#movie	446	positive
+update awesome amazing sequel #movie	#movie	465	positive
+poll useless today good #election	#election	155	negative
+awful amazing seen screen #phone	#phone	433	negative
+update carbon disappointed awful #climate	#climate	387	negative
+vote best wonderful today #election	#election	304	positive
+horrible average camera bad #phone	#phone	480	negative
+sequel horrible news excellent #movie	#movie	43	positive
+amazing good update summit #climate	#climate	147	positive
+amazing trailer awesome okay #movie	#movie	226	positive
+reading automation seen #ai	#ai	91	neutral
+good average wonderful debate #election	#election	33	positive
+happy wicket excellent #cricket	#cricket	218	positive
+update automation excellent angry #ai	#ai	174	negative
+screen excellent average seen #phone	#phone	236	neutral
+screen happy maybe good #phone	#phone	173	positive
+average update average screen #phone	#phone	110	neutral
+carbon seen love excellent #climate	#climate	420	positive
+summit hate news worst #climate	#climate	52	negative
+seen awesome bad summit #climate	#climate	179	negative
+awesome carbon useless average #climate	#climate	322	positive
+sequel today reading today #movie	#movie	485	neutral
+useless today bad vote #election	#election	309	negative
+update heatwave normal today #climate	#climate	220	neutral
+screen worst poor average #phone	#phone	350	negative
+great carbon seen love #climate	#climate	153	positive
+summit excellent fantastic normal #climate	#climate	440	positive
+fantastic wonderful match today #cricket	#cricket	78	positive
+okay captain horrible great #cricket	#cricket	319	positive
+update news poll #election	#election	500	neutral
+today maybe automation normal #ai	#ai	276	neutral
+hate bad news captain #cricket	#cricket	140	negative
+maybe awful useless match #cricket	#cricket	495	negative
+horrible awful debate update #election	#election	243	negative
+update worst poor wicket #cricket	#cricket	469	negative
+summit terrible happy today #climate	#climate	160	positive
+update hate great heatwave #climate	#climate	486	negative
+maybe summit useless wonderful #climate	#climate	354	positive
+okay actor happy great #movie	#movie	55	positive
+debate terrible news worst #election	#election	136	negative
+reading summit useless disappointed #climate	#climate	338	negative
+news poll best disappointed #election	#election	494	negative
+excellent love battery okay #phone	#phone	464	positive
+heatwave average love amazing #climate	#climate	411	positive
+poll fantastic normal excellent #election	#election	86	positive
+seen actor great maybe #movie	#movie	213	neutral
+reading worst actor awful #movie	#movie	178	negative
+battery seen normal #phone	#phone	81	neutral
+happy trailer excellent seen #movie	#movie	36	positive
+debate update today excellent #election	#election	27	neutral
+wonderful average battery best #phone	#phone	436	positive
+reading today camera seen #phone	#phone	7	neutral
+today worst actor useless #movie	#movie	245	negative
+normal trailer seen #movie	#movie	439	neutral
+news maybe average summit #climate	#climate	151	neutral
+maybe poor camera useless #phone	#phone	316	negative
+great good model #ai	#ai	257	positive
+today actor excellent great #movie	#movie	96	positive
+battery bad normal happy #phone	#phone	477	positive
+hate reading poll love #election	#election	431	positive
+reading happy average carbon #climate	#climate	93	neutral
+excellent debate useless seen #election	#election	273	negative
+match average angry horrible #cricket	#cricket	409	negative
+normal horrible summit disappointed #climate	#climate	311	negative
+seen reading trailer good #movie	#movie	75	neutral
+actor love reading bad #movie	#movie	373	positive
+average terrible best battery #phone	#phone	386	negative
+fantastic happy vote #election	#election	489	positive
+average sequel reading update #movie	#movie	289	neutral
+normal today news camera #phone	#phone	325	neutral
+awful match great #cricket	#cricket	49	positive
+amazing summit love average #climate	#climate	314	positive
+update sequel terrible poor #movie	#movie	88	positive
+battery good maybe terrible #phone	#phone	94	positive
+maybe awful actor happy #movie	#movie	2	positive
+trailer horrible today poor #movie	#movie	63	negative
+battery today news reading #phone	#phone	96	neutral
+okay model awful disappointed #ai	#ai	456	negative
+vote excellent seen awesome #election	#election	482	positive
+update camera maybe news #phone	#phone	347	neutral
+reading amazing chatbot excellent #ai	#ai	487	positive
+angry model news fantastic #ai	#ai	249	negative
+maybe poor automation useless #ai	#ai	302	negative
+disappointed today hate chatbot #ai	#ai	10	negative
+horrible update good carbon #climate	#climate	415	positive
+terrible actor update excellent #movie	#movie	48	positive
+news good carbon wonderful #climate	#climate	263	positive
+awful screen hate #phone	#phone	30	negative
+amazing heatwave awesome average #climate	#climate	330	positive
+okay news great heatwave #climate	#climate	120	neutral
+maybe terrible poor automation #ai	#ai	111	negative
+best useless update vote #election	#election	185	negative
+hate screen maybe love #phone	#phone	439	positive
+worst camera reading happy #phone	#phone	241	positive
+okay trailer update happy #movie	#movie	447	neutral
+trailer angry excellent reading #movie	#movie	101	positive
+captain maybe angry hate #cricket	#cricket	60	negative
+news happy debate wonderful #election	#election	148	positive
+match maybe today seen #cricket	#cricket	376	neutral
+love worst okay carbon #climate	#climate	21	positive
+good best today heatwave #climate	#climate	382	positive
+wicket wonderful awful #cricket	#cricket	59	positive
+battery news news #phone	#phone	108	neutral
+average maybe heatwave update #climate	#climate	428	neutral
+match news wonderful best #cricket	#cricket	66	positive
+vote disappointed bad okay #election	#election	198	negative
+normal average reading camera #phone	#phone	137	neutral
+maybe fantastic today summit #climate	#climate	148	neutral
+average happy best camera #phone	#phone	48	positive
+screen disappointed reading bad #phone	#phone	300	negative
+chatbot update average seen #ai	#ai	241	neutral
+reading maybe seen model #ai	#ai	148	neutral
+good best model seen #ai	#ai	223	positive
+awesome best today chatbot #ai	#ai	407	positive
+battery normal awesome news #phone	#phone	451	neutral
+poor okay wicket awful #cricket	#cricket	136	negative
+terrible debate useless okay #election	#election	53	negative
+excellent awesome debate average #election	#election	393	positive
+horrible disappointed reading chatbot #ai	#ai	211	negative
+camera disappointed okay poor #phone	#phone	77	negative
+poor bad update heatwave #climate	#climate	228	negative
+trailer horrible useless today #movie	#movie	145	negative
+today vote reading #election	#election	132	neutral
+news hate sequel great #movie	#movie	53	positive
+news captain normal fantastic #cricket	#cricket	286	neutral
+useless horrible carbon update #climate	#climate	441	negative
+okay useless horrible heatwave #climate	#climate	155	negative
+maybe amazing wonderful wicket #cricket	#cricket	158	positive
+amazing carbon horrible maybe #climate	#climate	173	negative
+bad horrible normal heatwave #climate	#climate	96	negative
+screen average terrible poor #phone	#phone	174	negative
+battery great update today #phone	#phone	13	neutral
+excellent trailer great average #movie	#movie	162	positive
+screen update okay news #phone	#phone	400	neutral
+seen poll average #election	#election	477	neutral
+today camera seen update #phone	#phone	449	neutral
+reading maybe today battery #phone	#phone	472	neutral
+automation okay average update #ai	#ai	180	neutral
+love screen amazing normal #phone	#phone	320	positive
+useless okay captain excellent #cricket	#cricket	344	positive
+average normal wonderful sequel #movie	#movie	1	neutral
+awesome normal camera excellent #phone	#phone	49	positive
+reading today best model #ai	#ai	43	neutral
+great amazing okay chatbot #ai	#ai	403	positive
+best fantastic update sequel #movie	#movie	303	positive
+happy debate good today #election	#election	159	positive
+horrible reading summit awful #climate	#climate	327	negative
+best wonderful maybe vote #election	#election	327	positive
+wonderful awesome seen debate #election	#election	58	positive
+today okay maybe poll #election	#election	90	neutral
+worst match normal fantastic #cricket	#cricket	60	positive
+poor worst vote update #election	#election	167	negative
+reading vote average #election	#election	384	neutral
+news average carbon today #climate	#climate	112	neutral
+angry poll reading worst #election	#election	238	negative
+best update wonderful summit #climate	#climate	262	positive
+normal awesome disappointed summit #climate	#climate	467	positive
+match update disappointed bad #cricket	#cricket	387	negative
+screen terrible disappointed today #phone	#phone	255	negative
+update fantastic wonderful actor #movie	#movie	409	positive
+summit update seen maybe #climate	#climate	90	neutral
+automation fantastic seen average #ai	#ai	66	neutral
+model seen today #ai	#ai	414	neutral
+poll news fantastic wonderful #election	#election	465	positive
+great today terrible camera #phone	#phone	195	negative
+terrible captain okay fantastic #cricket	#cricket	420	positive
+average match poor great #cricket	#cricket	110	positive
+screen great update good #phone	#phone	14	positive
+normal terrible model worst #ai	#ai	61	negative
+vote amazing excellent okay #election	#election	392	positive
+poor great carbon maybe #climate	#climate	34	negative
+news match update maybe #cricket	#cricket	40	neutral
+happy average chatbot awesome #ai	#ai	212	positive
+average vote wonderful seen #election	#election	127	neutral
+excellent wicket news reading #cricket	#cricket	10	neutral
+bad camera poor average #phone	#phone	100	negative
+good excellent vote news #election	#election	197	positive
+happy maybe amazing sequel #movie	#movie	265	positive
+fantastic happy poll reading #election	#election	397	positive
+fantastic match reading awful #cricket	#cricket	191	positive
+debate best amazing #election	#election	320	positive
+terrible reading great heatwave #climate	#climate	340	negative
+good update love heatwave #climate	#climate	418	positive
+today poll hate angry #election	#election	486	negative
+best wonderful trailer #movie	#movie	204	positive
+news angry sequel disappointed #movie	#movie	16	negative
+poor best poll news #election	#election	82	negative
+worst news wicket bad #cricket	#cricket	175	negative
+screen update poor angry #phone	#phone	65	negative
+okay wicket reading okay #cricket	#cricket	113	neutral
+news reading seen captain #cricket	#cricket	438	neutral
+amazing screen love #phone	#phone	201	positive
+wonderful chatbot reading love #ai	#ai	439	positive
+awful camera angry normal #phone	#phone	11	negative
+horrible bad summit normal #climate	#climate	416	negative
+wonderful trailer news useless #movie	#movie	334	positive
+vote okay normal normal #election	#election	71	neutral
+disappointed maybe carbon poor #climate	#climate	142	negative
+reading debate amazing #election	#election	98	neutral
+actor average update #movie	#movie	168	neutral
+trailer happy average excellent #movie	#movie	301	positive
+great battery reading #phone	#phone	4	neutral
+useless awful update sequel #movie	#movie	257	negative
+poor reading worst wicket #cricket	#cricket	29	negative
+best automation update love #ai	#ai	381	positive
+seen today automation #ai	#ai	263	neutral
+today update match average #cricket	#cricket	475	neutral
+hate sequel horrible maybe #movie	#movie	101	positive
+normal update average automation #ai	#ai	224	negative
+vote love today fantastic #election	#election	491	positive
+actor update okay maybe #movie	#movie	358	neutral
+normal debate worst horrible #election	#election	315	negative
+vote awesome useless #election	#election	364	negative
+battery disappointed amazing okay #phone	#phone	349	positive
+excellent maybe heatwave good #climate	#climate	418	positive
+useless vote terrible #election	#election	499	negative
+wicket update normal normal #cricket	#cricket	379	neutral
+poor camera terrible average #phone	#phone	233	negative
+seen summit happy useless #climate	#climate	447	negative
+normal excellent poor automation #ai	#ai	320	negative
+reading amazing model happy #ai	#ai	297	positive
+actor horrible today fantastic #movie	#movie	158	positive
+trailer happy average great #movie	#movie	157	positive
+wicket good reading love #cricket	#cricket	146	positive
+average great best debate #election	#election	171	positive
+maybe heatwave bad awful #climate	#climate	441	negative
+fantastic debate amazing news #election	#election	392	positive
+update fantastic camera best #phone	#phone	196	positive
+normal automation worst love #ai	#ai	427	negative
+average love carbon awful #climate	#climate	15	positive
+poll okay awesome great #election	#election	227	positive
+sequel okay great amazing #movie	#movie	256	positive
+normal amazing captain happy #cricket	#cricket	418	positive
+actor excellent average maybe #movie	#movie	54	neutral
+seen chatbot love #ai	#ai	384	neutral
+normal heatwave amazing best #climate	#climate	229	positive
+fantastic poll wonderful okay #election	#election	412	positive
+chatbot bad normal poor #ai	#ai	390	negative
+horrible terrible screen okay #phone	#phone	259	negative
+camera seen hate useless #phone	#phone	178	negative
+camera great normal normal #phone	#phone	58	neutral
+average best wicket amazing #cricket	#cricket	487	positive
+actor angry great average #movie	#movie	84	positive
+horrible poll useless #election	#election	315	negative
+poll disappointed hate average #election	#election	324	negative
+normal news wicket news #cricket	#cricket	195	neutral
+bad captain maybe angry #cricket	#cricket	51	negative
+actor reading update best #movie	#movie	360	neutral
+awesome bad actor #movie	#movie	162	positive
+match worst angry #cricket	#cricket	118	negative
+terrible poor maybe automation #ai	#ai	278	negative
+worst today automation best #ai	#ai	443	positive
+chatbot normal normal happy #ai	#ai	39	neutral
+debate news average love #election	#election	474	neutral
+okay chatbot #ai	#ai	178	neutral
+sequel horrible update useless #movie	#movie	406	negative
+maybe update debate news #election	#election	455	neutral
+maybe fantastic happy automation #ai	#ai	160	positive
+seen love chatbot excellent #ai	#ai	413	positive
+today trailer maybe update #movie	#movie	121	neutral
+heatwave news love angry #climate	#climate	204	negative
+automation update hate best #ai	#ai	97	negative
+okay hate love actor #movie	#movie	298	negative
+amazing news battery fantastic #phone	#phone	392	positive
+awesome captain seen good #cricket	#cricket	389	neutral
+summit average bad horrible #climate	#climate	142	negative
+terrible battery average useless #phone	#phone	474	negative
+update heatwave amazing awesome #climate	#climate	90	positive
+carbon update love #climate	#climate	358	neutral
+great actor reading awesome #movie	#movie	378	positive
+average great captain horrible #cricket	#cricket	304	positive
+seen news love wicket #cricket	#cricket	376	neutral
+best happy today captain #cricket	#cricket	138	positive
+hate sequel update awful #movie	#movie	55	negative
+excellent poor captain average #cricket	#cricket	62	negative
+camera today normal reading #phone	#phone	7	neutral
+battery great okay wonderful #phone	#phone	365	neutral
+maybe match angry worst #cricket	#cricket	305	negative
+seen fantastic average match #cricket	#cricket	269	neutral
+screen excellent best today #phone	#phone	402	positive
+debate average maybe #election	#election	424	neutral
+happy trailer maybe great #movie	#movie	436	positive
+news poll maybe okay #election	#election	474	neutral
+model seen wonderful #ai	#ai	148	neutral
+useless sequel okay horrible #movie	#movie	199	negative
+maybe awful excellent heatwave #climate	#climate	362	positive
+today summit average maybe #climate	#climate	395	neutral
+fantastic trailer update amazing #movie	#movie	357	neutral
+good seen horrible camera #phone	#phone	322	positive
+trailer today love amazing #movie	#movie	292	positive
+good screen wonderful average #phone	#phone	114	positive
+excellent average wicket great #cricket	#cricket	334	negative
+awesome happy today chatbot #ai	#ai	486	positive
+poor screen news terrible #phone	#phone	10	negative
+maybe poor chatbot worst #ai	#ai	462	negative
+love wicket seen useless #cricket	#cricket	335	neutral
+fantastic poll normal best #election	#election	149	negative
+trailer reading today #movie	#movie	190	neutral
+awesome news best trailer #movie	#movie	441	positive
+update maybe fantastic camera #phone	#phone	414	neutral
+heatwave angry update disappointed #climate	#climate	293	negative
+update sequel bad awful #movie	#movie	315	negative
+disappointed wicket normal love #cricket	#cricket	209	positive
+bad today poor automation #ai	#ai	94	negative
+okay useless disappointed sequel #movie	#movie	55	negative
+automation normal wonderful seen #ai	#ai	318	neutral
+useless amazing maybe chatbot #ai	#ai	490	positive
+update debate maybe #election	#election	168	neutral
+poll excellent great seen #election	#election	402	positive
+average seen battery #phone	#phone	294	neutral
+awful great screen news #phone	#phone	443	negative
+update awful disappointed carbon #climate	#climate	37	negative
+update best actor horrible #movie	#movie	90	negative
+normal summit seen reading #climate	#climate	220	negative
+amazing normal today carbon #climate	#climate	72	neutral
+chatbot okay average #ai	#ai	425	negative
+camera terrible update horrible #phone	#phone	259	negative
+normal today wicket #cricket	#cricket	344	positive
+news today screen #phone	#phone	49	neutral
+vote fantastic angry news #election	#election	307	negative
+angry wonderful screen #phone	#phone	372	neutral
+news okay poll reading #election	#election	410	neutral
+useless love battery #phone	#phone	466	negative
+okay seen wicket love #cricket	#cricket	17	neutral
+wonderful captain average fantastic #cricket	#cricket	309	positive
+worst angry vote maybe #election	#election	149	negative
+battery fantastic reading good #phone	#phone	114	positive
+today awesome best heatwave #climate	#climate	303	positive
+vote wonderful best #election	#election	208	positive
+poor model horrible #ai	#ai	192	negative
+seen vote amazing great #election	#election	60	positive
+camera today bad poor #phone	#phone	236	negative
+awful useless poll #election	#election	275	negative
+camera disappointed maybe best #phone	#phone	478	positive
+normal awesome maybe captain #cricket	#cricket	309	neutral
+worst average captain awesome #cricket	#cricket	413	negative
+disappointed camera bad #phone	#phone	431	negative
+awful bad update vote #election	#election	394	negative
+actor poor seen worst #movie	#movie	257	negative
+best update automation bad #ai	#ai	331	positive
+amazing heatwave love average #climate	#climate	335	positive
+maybe amazing summit excellent #climate	#climate	373	positive
+maybe match happy poor #cricket	#cricket	45	positive
+today chatbot great amazing #ai	#ai	442	positive
+okay bad awful debate #election	#election	357	negative
+camera today excellent wonderful #phone	#phone	106	positive
+poor captain normal bad #cricket	#cricket	190	negative
+carbon disappointed normal hate #climate	#climate	239	negative
+update good maybe heatwave #climate	#climate	496	neutral
+news model awful disappointed #ai	#ai	432	negative
+today match news normal #cricket	#cricket	204	neutral
+useless wicket best #cricket	#cricket	468	negative
+awesome angry automation okay #ai	#ai	349	positive
+heatwave today normal normal #climate	#climate	216	neutral
+normal news model #ai	#ai	302	neutral
+match happy news update #cricket	#cricket	277	neutral
+love hate news match #cricket	#cricket	324	positive
+camera horrible maybe good #phone	#phone	172	negative
+sequel average love fantastic #movie	#movie	355	positive
+update seen reading model #ai	#ai	336	neutral
+poll normal hate excellent #election	#election	199	positive
+wonderful screen excellent today #phone	#phone	287	positive
+excellent match disappointed reading #cricket	#cricket	284	positive
+actor poor average angry #movie	#movie	281	negative
+angry bad today camera #phone	#phone	204	negative
+today match news average #cricket	#cricket	292	neutral
+actor average worst disappointed #movie	#movie	234	negative
+happy seen captain horrible #cricket	#cricket	256	positive
+awful seen trailer disappointed #movie	#movie	490	negative
+okay captain maybe #cricket	#cricket	332	neutral
+awful reading camera terrible #phone	#phone	49	negative
+horrible captain useless seen #cricket	#cricket	13	negative
+reading maybe poll average #election	#election	298	neutral
+match reading today #cricket	#cricket	443	neutral
+screen average best good #phone	#phone	182	positive
+camera seen okay #phone	#phone	446	neutral
+chatbot seen amazing seen #ai	#ai	67	neutral
+wonderful maybe carbon awesome #climate	#climate	51	positive
+news today wicket #cricket	#cricket	249	neutral
+news horrible great model #ai	#ai	156	negative
+captain reading maybe seen #cricket	#cricket	304	neutral
+happy best reading screen #phone	#phone	28	positive
+awesome reading news camera #phone	#phone	316	neutral
+carbon useless best seen #climate	#climate	30	negative
+chatbot reading today #ai	#ai	287	neutral
+good model reading wonderful #ai	#ai	109	positive
+today poll today happy #election	#election	467	neutral
+fantastic carbon love #climate	#climate	81	positive
+news normal seen heatwave #climate	#climate	173	neutral
+hate screen update angry #phone	#phone	340	neutral
+seen debate useless awful #election	#election	167	negative
+match worst average bad #cricket	#cricket	194	negative
+update seen model maybe #ai	#ai	409	neutral
+carbon normal fantastic news #climate	#climate	359	neutral
+news okay update automation #ai	#ai	107	neutral
+average wonderful sequel fantastic #movie	#movie	320	positive
+wicket maybe best today #cricket	#cricket	47	positive
+update best battery wonderful #phone	#phone	489	positive
+maybe summit awesome useless #climate	#climate	94	negative
+best sequel good #movie	#movie	323	positive
+chatbot hate awful okay #ai	#ai	232	negative
+normal carbon reading #climate	#climate	390	neutral
+carbon excellent okay fantastic #climate	#climate	494	positive
+useless today happy screen #phone	#phone	200	neutral
+debate maybe seen seen #election	#election	389	neutral
+match wonderful reading #cricket	#cricket	448	neutral
+match happy great news #cricket	#cricket	428	positive
+normal reading reading actor #movie	#movie	302	neutral
+good screen best maybe #phone	#phone	184	positive
+summit useless angry update #climate	#climate	110	negative
+excellent heatwave great reading #climate	#climate	166	positive
+bad awful seen screen #phone	#phone	315	negative
+great disappointed reading summit #climate	#climate	412	negative
+disappointed wonderful okay camera #phone	#phone	436	negative
+disappointed fantastic update match #cricket	#cricket	253	negative
+debate news useless worst #election	#election	98	negative
+useless angry maybe battery #phone	#phone	182	negative
+good maybe poor automation #ai	#ai	27	positive
+update maybe screen normal #phone	#phone	291	neutral
+captain best wonderful update #cricket	#cricket	484	positive
+disappointed battery okay useless #phone	#phone	427	neutral
+fantastic vote normal today #election	#election	450	neutral
+seen fantastic wicket terrible #cricket	#cricket	6	positive
+excellent model love normal #ai	#ai	450	positive
+maybe debate love poor #election	#election	313	positive
+wicket news angry poor #cricket	#cricket	415	negative
+terrible excellent sequel #movie	#movie	193	negative
+model great excellent #ai	#ai	378	positive
+fantastic happy automation seen #ai	#ai	364	positive
+maybe horrible match worst #cricket	#cricket	199	neutral
+awesome average hate poll #election	#election	418	negative
+camera okay news awesome #phone	#phone	145	positive
+carbon normal wonderful happy #climate	#climate	94	positive
+angry worst automation maybe #ai	#ai	485	negative
+today poll awful bad #election	#election	12	negative
+poor reading useless battery #phone	#phone	189	negative
+hate chatbot update love #ai	#ai	198	negative
+screen happy best today #phone	#phone	131	positive
+poll fantastic average bad #election	#election	227	negative
+average excellent camera fantastic #phone	#phone	280	positive
+seen camera update average #phone	#phone	92	neutral
+angry reading battery awful #phone	#phone	390	negative
+camera okay maybe #phone	#phone	103	neutral
+bad trailer terrible today #movie	#movie	212	negative
+awful angry automation #ai	#ai	242	negative
+news camera excellent love #phone	#phone	346	positive
+reading battery excellent awesome #phone	#phone	462	positive
+model amazing love seen #ai	#ai	9	positive
+bad update fantastic wicket #cricket	#cricket	144	positive
+best captain today wonderful #cricket	#cricket	107	positive
+good excellent automation seen #ai	#ai	498	positive
+awesome normal good poll #election	#election	218	positive
+wicket amazing hate reading #cricket	#cricket	500	positive
+wonderful maybe excellent sequel #movie	#movie	116	neutral
+excellent heatwave fantastic news #climate	#climate	195	positive
+average trailer fantastic awful #movie	#movie	142	positive
+vote update update news #election	#election	411	neutral
+average reading poll today #election	#election	189	neutral
+disappointed excellent update carbon #climate	#climate	494	positive
+captain seen maybe seen #cricket	#cricket	34	neutral
+today bad camera awful #phone	#phone	248	positive
+useless maybe captain worst #cricket	#cricket	152	negative
+horrible match update wonderful #cricket	#cricket	101	positive
+average maybe today sequel #movie	#movie	165	neutral
+happy today battery love #phone	#phone	47	positive
+fantastic excellent wicket normal #cricket	#cricket	116	positive
+okay vote okay #election	#election	387	neutral
+happy sequel news angry #movie	#movie	203	positive
+vote reading maybe reading #election	#election	228	neutral
+summit average fantastic worst #climate	#climate	331	negative
+trailer love seen #movie	#movie	471	neutral
+seen normal camera reading #phone	#phone	492	neutral
+update awesome wonderful vote #election	#election	61	positive
+great horrible sequel average #movie	#movie	19	negative
+angry awful okay camera #phone	#phone	353	positive
+hate battery angry #phone	#phone	461	negative
+average today today captain #cricket	#cricket	492	neutral
+battery today average today #phone	#phone	435	neutral
+angry normal heatwave worst #climate	#climate	250	negative
+disappointed update model poor #ai	#ai	458	negative
+great wonderful reading chatbot #ai	#ai	303	positive
+automation okay news today #ai	#ai	388	neutral
+seen model wonderful great #ai	#ai	48	positive
+good awful automation news #ai	#ai	169	positive
+battery terrible news worst #phone	#phone	51	negative
+vote love wonderful news #election	#election	33	positive
+update model disappointed horrible #ai	#ai	336	negative
+debate okay happy seen #election	#election	163	neutral
+horrible worst poll news #election	#election	289	negative
+vote today update seen #election	#election	383	neutral
+poll average update good #election	#election	189	neutral
+excellent happy wicket #cricket	#cricket	306	positive
+news sequel great excellent #movie	#movie	464	positive
+happy awesome today debate #election	#election	97	positive
+sequel today horrible wonderful #movie	#movie	191	positive
+news happy poll #election	#election	232	neutral
+angry fantastic summit seen #climate	#climate	21	negative
+happy model good average #ai	#ai	118	positive
+today reading debate #election	#election	292	neutral
+horrible fantastic sequel normal #movie	#movie	296	negative
+seen normal carbon normal #climate	#climate	223	neutral
+carbon best maybe good #climate	#climate	111	positive
+reading seen wicket seen #cricket	#cricket	10	neutral
+update awesome terrible camera #phone	#phone	24	negative
+maybe awful terrible vote #election	#election	446	positive
+automation amazing happy #ai	#ai	398	positive
+screen useless awful #phone	#phone	85	negative
+maybe amazing awesome model #ai	#ai	69	positive
+news update model #ai	#ai	255	neutral
+reading angry excellent vote #election	#election	442	positive
+worst seen fantastic summit #climate	#climate	125	positive
+debate disappointed bad okay #election	#election	34	negative
+amazing okay good wicket #cricket	#cricket	235	positive
+captain excellent love #cricket	#cricket	477	positive
+awesome camera bad average #phone	#phone	409	negative
+okay poll seen reading #election	#election	415	neutral
+disappointed horrible reading captain #cricket	#cricket	398	negative
+vote horrible good reading #election	#election	237	negative
+update poor disappointed vote #election	#election	223	negative
+best camera today love #phone	#phone	312	positive
+useless maybe amazing poll #election	#election	459	negative
+happy maybe wonderful camera #phone	#phone	310	negative
+fantastic excellent average debate #election	#election	107	positive
+love poll terrible normal #election	#election	209	positive
+seen bad poor automation #ai	#ai	441	negative
+today wicket excellent fantastic #cricket	#cricket	122	positive
+reading seen average summit #climate	#climate	103	neutral
+vote good happy #election	#election	145	positive
+match normal update news #cricket	#cricket	130	neutral
+camera love awesome seen #phone	#phone	8	positive
+hate news bad summit #climate	#climate	350	negative
+bad best okay battery #phone	#phone	158	positive
+maybe summit average normal #climate	#climate	172	neutral
+automation horrible wonderful #ai	#ai	406	negative
+excellent amazing chatbot #ai	#ai	317	positive
+terrible worst news actor #movie	#movie	332	negative
+disappointed news wicket great #cricket	#cricket	402	negative
+terrible reading actor fantastic #movie	#movie	186	neutral
+fantastic model okay bad #ai	#ai	40	positive
+good wonderful normal vote #election	#election	170	positive
+wonderful horrible captain maybe #cricket	#cricket	322	neutral
+wonderful angry model #ai	#ai	207	negative
+bad carbon useless seen #climate	#climate	416	negative
+okay amazing sequel worst #movie	#movie	211	positive
+amazing model wonderful normal #ai	#ai	223	positive
+best amazing model okay #ai	#ai	271	positive
+automation happy seen news #ai	#ai	260	neutral
+excellent good reading trailer #movie	#movie	438	positive
+poor awful news summit #climate	#climate	128	positive
+actor update normal today #movie	#movie	490	neutral
+awful terrible heatwave seen #climate	#climate	18	neutral
+match reading angry terrible #cricket	#cricket	480	negative
+vote average reading #election	#election	142	neutral
+horrible model disappointed #ai	#ai	338	positive
+okay normal seen battery #phone	#phone	272	neutral
+debate angry normal terrible #election	#election	486	negative
+summit horrible awful maybe #climate	#climate	100	negative
+normal camera good best #phone	#phone	297	positive
+average sequel hate poor #movie	#movie	268	negative
+average heatwave excellent good #climate	#climate	41	neutral
+today okay actor love #movie	#movie	246	neutral
+disappointed okay model poor #ai	#ai	133	negative
+vote news good #election	#election	222	neutral
+reading wonderful love battery #phone	#phone	408	positive
+wonderful excellent captain okay #cricket	#cricket	285	positive
+screen good average hate #phone	#phone	492	positive
+seen news trailer maybe #movie	#movie	371	neutral
+okay worst happy actor #movie	#movie	262	positive
+okay summit normal seen #climate	#climate	148	neutral
+seen awesome happy sequel #movie	#movie	46	positive
+normal automation news #ai	#ai	437	neutral
+automation good great news #ai	#ai	106	positive
+chatbot update normal today #ai	#ai	464	neutral
+battery angry today worst #phone	#phone	276	negative
+best match good today #cricket	#cricket	140	positive
+okay reading normal wicket #cricket	#cricket	479	neutral
+camera normal amazing #phone	#phone	197	neutral
+today normal seen debate #election	#election	217	neutral
+worst summit useless #climate	#climate	152	negative
+summit hate wonderful maybe #climate	#climate	293	positive
+good best normal screen #phone	#phone	454	positive
+poll news okay update #election	#election	70	neutral
+sequel hate today bad #movie	#movie	278	negative
+normal reading trailer #movie	#movie	392	neutral
+great excellent debate reading #election	#election	244	positive
+fantastic vote maybe good #election	#election	171	positive
+poor angry okay chatbot #ai	#ai	486	negative
+happy screen okay today #phone	#phone	390	neutral
+amazing excellent screen okay #phone	#phone	393	positive
+wonderful match worst reading #cricket	#cricket	468	positive
+news okay battery amazing #phone	#phone	239	neutral
+love reading heatwave angry #climate	#climate	341	negative
+average heatwave terrible hate #climate	#climate	224	negative
+worst seen poll poor #election	#election	402	negative
+heatwave seen amazing wonderful #climate	#climate	351	positive
+wicket wonderful average #cricket	#cricket	147	neutral
+awful today heatwave hate #climate	#climate	152	negative
+model update worst poor #ai	#ai	252	negative
+screen wonderful fantastic #phone	#phone	204	positive
+worst okay disappointed trailer #movie	#movie	143	negative
+useless heatwave good reading #climate	#climate	349	negative
+seen summit update reading #climate	#climate	91	neutral
+wonderful wicket update amazing #cricket	#cricket	265	positive
+okay poor disappointed wicket #cricket	#cricket	38	negative
+model average seen okay #ai	#ai	373	neutral
+poll update news seen #election	#election	356	neutral
+debate today update average #election	#election	226	neutral
+awful horrible today wicket #cricket	#cricket	147	negative
+great normal wonderful debate #election	#election	300	positive
+amazing trailer normal awesome #movie	#movie	349	positive
+model wonderful good maybe #ai	#ai	149	positive
+love actor today amazing #movie	#movie	377	positive
+vote worst maybe love #election	#election	367	negative
+amazing carbon good news #climate	#climate	136	positive
+battery terrible love today #phone	#phone	330	positive
+battery news awesome wonderful #phone	#phone	489	positive
+good automation reading normal #ai	#ai	250	neutral
+average seen sequel news #movie	#movie	92	neutral
+screen okay amazing horrible #phone	#phone	70	negative
+average great worst summit #climate	#climate	265	negative
+horrible disappointed seen summit #climate	#climate	103	negative
+normal angry worst model #ai	#ai	329	negative
+okay heatwave awesome disappointed #climate	#climate	47	negative
+awful heatwave amazing average #climate	#climate	195	positive
+amazing love normal battery #phone	#phone	220	positive
+amazing love news camera #phone	#phone	268	positive
+disappointed average poll happy #election	#election	414	negative
+disappointed sequel average worst #movie	#movie	187	negative
+okay camera great worst #phone	#phone	285	negative
+camera wonderful love news #phone	#phone	133	positive
+love reading seen debate #election	#election	33	neutral
+automation awesome love update #ai	#ai	303	positive
+love automation news poor #ai	#ai	251	neutral
+wonderful terrible seen match #cricket	#cricket	2	negative
+worst match angry average #cricket	#cricket	425	negative
+debate useless hate okay #election	#election	301	negative
+okay reading screen okay #phone	#phone	1	neutral
+average disappointed match wonderful #cricket	#cricket	252	negative
+seen trailer news maybe #movie	#movie	245	neutral
+excellent poor update carbon #climate	#climate	452	positive
+okay screen awesome best #phone	#phone	132	positive
+worst automation terrible today #ai	#ai	260	negative
+reading chatbot bad angry #ai	#ai	276	negative
+poor vote okay bad #election	#election	261	negative
+bad screen maybe awful #phone	#phone	22	negative
+normal great happy carbon #climate	#climate	285	positive
+poll terrible disappointed news #election	#election	192	negative
+screen okay fantastic poor #phone	#phone	422	positive
+good actor okay amazing #movie	#movie	202	positive
+battery horrible maybe poor #phone	#phone	327	negative
+vote seen worst terrible #election	#election	465	negative
+poll great useless news #election	#election	240	negative
+poor average actor terrible #movie	#movie	211	negative
+awful disappointed heatwave update #climate	#climate	195	negative
+disappointed carbon today terrible #climate	#climate	184	negative
+debate disappointed normal great #election	#election	190	negative
+okay wonderful love heatwave #climate	#climate	349	positive
+angry update useless captain #cricket	#cricket	174	neutral
+heatwave seen today good #climate	#climate	394	neutral
+terrible update hate camera #phone	#phone	219	negative
+angry screen bad average #phone	#phone	417	negative
+captain hate okay angry #cricket	#cricket	447	negative
+today okay chatbot news #ai	#ai	27	neutral
+excellent best debate seen #election	#election	89	positive
+awesome bad match #cricket	#cricket	378	positive
+terrible vote useless average #election	#election	391	negative
+vote average good horrible #election	#election	492	negative
+news automation best fantastic #ai	#ai	107	positive
+news worst carbon horrible #climate	#climate	376	negative
+screen update #phone	#phone	129	neutral
+update battery great good #phone	#phone	330	positive
+average maybe sequel amazing #movie	#movie	32	neutral
+hate wonderful sequel normal #movie	#movie	469	positive
+seen trailer disappointed bad #movie	#movie	209	negative
+hate carbon love okay #climate	#climate	427	negative
+model love fantastic update #ai	#ai	0	positive
+screen maybe happy fantastic #phone	#phone	289	positive
+okay carbon best wonderful #climate	#climate	432	positive
+love automation maybe okay #ai	#ai	283	neutral
+news automation great amazing #ai	#ai	49	positive
+wonderful summit reading awful #climate	#climate	415	negative
+good average bad actor #movie	#movie	64	negative
+fantastic okay hate wicket #cricket	#cricket	90	negative
+heatwave reading great disappointed #climate	#climate	473	negative
+today match okay #cricket	#cricket	417	neutral
+great trailer fantastic okay #movie	#movie	489	positive
+terrible poor maybe camera #phone	#phone	442	negative
+wonderful news camera happy #phone	#phone	18	positive
+maybe wicket good excellent #cricket	#cricket	215	positive
+fantastic update heatwave #climate	#climate	409	neutral
+average poll angry bad #election	#election	186	negative
+love maybe disappointed battery #phone	#phone	51	positive
+chatbot normal update #ai	#ai	317	neutral
+match average happy great #cricket	#cricket	80	positive
+best amazing maybe screen #phone	#phone	490	positive
+seen sequel love happy #movie	#movie	32	positive
+wonderful seen automation great #ai	#ai	17	positive
+model hate okay useless #ai	#ai	355	negative
+useless maybe worst trailer #movie	#movie	111	negative
+debate angry news great #election	#election	359	positive
+disappointed love vote normal #election	#election	124	negative
+update terrible chatbot useless #ai	#ai	278	negative
+camera awful terrible average #phone	#phone	452	negative
+average trailer best #movie	#movie	92	neutral
+terrible awful maybe poll #election	#election	54	negative
+today today automation #ai	#ai	384	neutral
+maybe normal match seen #cricket	#cricket	336	neutral
+amazing poor okay automation #ai	#ai	249	positive
+normal disappointed captain good #cricket	#cricket	141	positive
+news amazing sequel wonderful #movie	#movie	208	positive
+maybe horrible excellent wicket #cricket	#cricket	45	positive
+reading terrible screen horrible #phone	#phone	83	negative
+awesome update great debate #election	#election	196	positive
+debate wonderful awesome maybe #election	#election	130	negative
+today poor poll amazing #election	#election	75	negative
+trailer reading good angry #movie	#movie	120	negative
+vote disappointed love seen #election	#election	345	positive
+best fantastic maybe wicket #cricket	#cricket	201	positive
+normal screen update #phone	#phone	469	neutral
+excellent amazing update captain #cricket	#cricket	445	positive
+reading great terrible match #cricket	#cricket	154	positive
+best wicket love maybe #cricket	#cricket	253	positive
+normal terrible carbon awful #climate	#climate	408	negative
+normal best camera love #phone	#phone	236	positive
+today update battery best #phone	#phone	32	neutral
+okay awful model love #ai	#ai	116	positive
+angry summit worst #climate	#climate	90	negative
+news excellent seen trailer #movie	#movie	97	neutral
+summit okay today reading #climate	#climate	464	neutral
+poor average automation hate #ai	#ai	487	negative
+poor useless heatwave average #climate	#climate	166	negative
+wonderful average camera awful #phone	#phone	78	positive
+today useless awful sequel #movie	#movie	442	negative
+vote okay best poor #election	#election	76	negative
+fantastic amazing update automation #ai	#ai	128	positive
+heatwave disappointed normal terrible #climate	#climate	108	negative
+carbon average today love #climate	#climate	373	neutral
+angry trailer awesome maybe #movie	#movie	457	positive
+average battery amazing wonderful #phone	#phone	121	positive
+great trailer bad seen #movie	#movie	74	negative
+great chatbot excellent okay #ai	#ai	237	positive
+useless awesome news model #ai	#ai	356	positive
+excellent maybe love battery #phone	#phone	436	neutral
+good maybe wonderful captain #cricket	#cricket	381	positive
+maybe wonderful poll bad #election	#election	451	negative
+wicket wonderful hate average #cricket	#cricket	298	positive
+match maybe love great #cricket	#cricket	189	positive
+vote excellent best update #election	#election	497	positive
+normal today reading automation #ai	#ai	80	neutral
+wonderful sequel awesome reading #movie	#movie	202	positive
+amazing heatwave maybe excellent #climate	#climate	19	positive
+awful seen hate match #cricket	#cricket	101	negative
+seen vote okay amazing #election	#election	343	neutral
+update horrible best camera #phone	#phone	466	positive
+average debate awesome news #election	#election	46	neutral
+disappointed screen wonderful reading #phone	#phone	164	negative
+disappointed reading wicket amazing #cricket	#cricket	162	positive
+disappointed useless update heatwave #climate	#climate	406	negative
+terrible awesome maybe model #ai	#ai	484	positive
+good news hate screen #phone	#phone	195	positive
+vote poor happy seen #election	#election	237	negative
+excellent chatbot fantastic #ai	#ai	379	neutral
+wicket amazing news best #cricket	#cricket	14	positive
+maybe actor great maybe #movie	#movie	237	neutral
+sequel maybe angry awful #movie	#movie	173	negative
+great chatbot awesome #ai	#ai	261	neutral
+trailer poor awful update #movie	#movie	384	negative
+fantastic debate amazing maybe #election	#election	484	positive
+awful average screen fantastic #phone	#phone	83	positive
+carbon reading news normal #climate	#climate	142	neutral
+good summit seen #climate	#climate	276	positive
+match love okay normal #cricket	#cricket	473	neutral
+screen love wonderful okay #phone	#phone	451	positive
+useless worst news summit #climate	#climate	203	negative
+normal battery terrible happy #phone	#phone	459	positive
+love poll poor news #election	#election	325	negative
+summit happy awesome normal #climate	#climate	329	positive
+disappointed average debate horrible #election	#election	445	negative
+wonderful captain news disappointed #cricket	#cricket	453	negative
+bad today poor captain #cricket	#cricket	124	negative
+update wicket seen today #cricket	#cricket	339	neutral
+sequel love average disappointed #movie	#movie	273	negative
+seen wicket okay #cricket	#cricket	134	neutral
+seen trailer okay best #movie	#movie	182	neutral
+bad trailer reading fantastic #movie	#movie	334	positive
+okay automation okay awesome #ai	#ai	340	neutral
+wicket average love today #cricket	#cricket	393	neutral
+maybe awesome terrible vote #election	#election	190	negative
+heatwave today normal average #climate	#climate	359	neutral
+average fantastic heatwave awesome #climate	#climate	328	positive
+good today excellent summit #climate	#climate	51	positive
+battery today horrible disappointed #phone	#phone	157	negative
+today awesome excellent wicket #cricket	#cricket	104	positive
+wonderful model terrible okay #ai	#ai	259	positive
+terrible heatwave poor today #climate	#climate	209	negative
+awesome captain news excellent #cricket	#cricket	376	positive
+camera maybe awful angry #phone	#phone	26	negative
+maybe summit wonderful normal #climate	#climate	304	neutral
+reading average reading screen #phone	#phone	168	neutral
+average sequel #movie	#movie	419	neutral
+seen normal news poll #election	#election	267	neutral
+awesome poor screen okay #phone	#phone	140	positive
+normal love amazing captain #cricket	#cricket	45	positive
+okay wonderful sequel good #movie	#movie	5	positive
+disappointed reading debate best #election	#election	367	positive
+reading chatbot amazing horrible #ai	#ai	107	positive
+match useless hate today #cricket	#cricket	122	negative
+okay carbon useless awesome #climate	#climate	324	negative
+update poll reading excellent #election	#election	446	neutral
+news normal reading model #ai	#ai	354	neutral
+good reading wonderful automation #ai	#ai	63	positive
+camera angry hate #phone	#phone	389	negative
+news seen heatwave #climate	#climate	309	neutral
+worst automation disappointed #ai	#ai	87	negative
+news vote news happy #election	#election	81	neutral
+poor normal best wicket #cricket	#cricket	77	negative
+angry seen excellent actor #movie	#movie	55	neutral
+happy summit awesome update #climate	#climate	398	positive
+chatbot seen update update #ai	#ai	288	neutral
+normal chatbot love horrible #ai	#ai	253	negative
+excellent vote happy reading #election	#election	125	positive
+battery reading amazing worst #phone	#phone	298	negative
+horrible wicket average useless #cricket	#cricket	368	negative
+today bad awful heatwave #climate	#climate	87	negative
+poor screen good update #phone	#phone	132	negative
+normal automation poor horrible #ai	#ai	391	negative
+amazing awesome today heatwave #climate	#climate	140	positive
+amazing love battery normal #phone	#phone	31	positive
+seen chatbot update reading #ai	#ai	408	neutral
+chatbot maybe normal update #ai	#ai	316	neutral
+excellent model happy #ai	#ai	127	positive
+battery normal horrible worst #phone	#phone	492	negative
+awesome match okay bad #cricket	#cricket	297	negative
+actor angry average horrible #movie	#movie	334	negative
+average okay debate reading #election	#election	326	neutral
+excellent news poll bad #election	#election	90	positive
+update actor hate happy #movie	#movie	15	negative
+automation worst awful average #ai	#ai	222	negative
+useless bad update match #cricket	#cricket	422	negative
+today okay chatbot seen #ai	#ai	83	neutral
+awful match horrible average #cricket	#cricket	39	negative
+angry news poor carbon #climate	#climate	211	negative
+reading wonderful best automation #ai	#ai	77	positive
+maybe angry bad model #ai	#ai	313	negative
+battery normal average #phone	#phone	264	negative
+captain update hate poor #cricket	#cricket	100	negative
+awesome sequel angry okay #movie	#movie	103	negative
+terrible vote maybe worst #election	#election	123	negative
+news automation normal #ai	#ai	132	neutral
+automation today news #ai	#ai	285	neutral
+poor okay summit horrible #climate	#climate	398	negative
+happy okay good chatbot #ai	#ai	69	positive
+great wonderful seen actor #movie	#movie	37	positive
+model good today useless #ai	#ai	149	negative
+heatwave happy normal love #climate	#climate	390	positive
+sequel wonderful seen angry #movie	#movie	393	negative
+update awesome normal poll #election	#election	303	neutral
+today today captain fantastic #cricket	#cricket	395	neutral
+wicket okay awful horrible #cricket	#cricket	272	negative
+normal okay trailer seen #movie	#movie	361	neutral
+bad amazing screen maybe #phone	#phone	229	positive
+best update camera love #phone	#phone	183	positive
+fantastic good heatwave #climate	#climate	90	positive
+automation hate reading awesome #ai	#ai	397	positive
+horrible model fantastic news #ai	#ai	92	positive
+battery amazing seen horrible #phone	#phone	61	negative
+average battery reading okay #phone	#phone	427	neutral
+screen amazing average awful #phone	#phone	237	positive
+angry terrible seen chatbot #ai	#ai	192	negative
+maybe best heatwave awful #climate	#climate	31	negative
+poll today wonderful #election	#election	60	neutral
+love battery happy maybe #phone	#phone	500	neutral
+debate maybe today okay #election	#election	22	negative
+maybe amazing awful heatwave #climate	#climate	178	negative
+seen love amazing vote #election	#election	115	neutral
+reading screen maybe #phone	#phone	415	neutral
+awesome heatwave normal bad #climate	#climate	314	positive
+update horrible best vote #election	#election	104	positive
+average camera average normal #phone	#phone	322	positive
+maybe camera amazing love #phone	#phone	138	positive
+today wonderful great chatbot #ai	#ai	25	positive
+wonderful news average carbon #climate	#climate	408	neutral
+actor love terrible maybe #movie	#movie	387	negative
+wonderful debate today update #election	#election	325	neutral
+carbon worst excellent #climate	#climate	185	negative
+normal match disappointed useless #cricket	#cricket	207	negative
+seen poll update #election	#election	89	neutral
+heatwave angry best update #climate	#climate	99	neutral
+okay okay vote reading #election	#election	428	neutral
+awesome battery wonderful update #phone	#phone	425	positive
+angry reading good model #ai	#ai	438	negative
+normal debate fantastic useless #election	#election	468	positive
+trailer maybe news update #movie	#movie	450	neutral
+normal today battery #phone	#phone	39	positive
+excellent fantastic battery today #phone	#phone	189	positive
+fantastic trailer amazing #movie	#movie	304	positive
+news match maybe today #cricket	#cricket	134	neutral
+normal horrible fantastic actor #movie	#movie	493	positive
+wicket fantastic average best #cricket	#cricket	292	positive
+maybe best amazing chatbot #ai	#ai	451	negative
+seen battery love awesome #phone	#phone	280	positive
+useless news vote angry #election	#election	346	negative
+okay best heatwave poor #climate	#climate	205	positive
+seen hate debate horrible #election	#election	214	negative
+love useless news actor #movie	#movie	497	negative
+disappointed bad maybe automation #ai	#ai	188	negative
+seen reading captain #cricket	#cricket	238	neutral
+good best okay sequel #movie	#movie	52	positive
+awful screen love #phone	#phone	450	negative
+chatbot love good #ai	#ai	431	positive
+useless good news carbon #climate	#climate	479	negative
+normal summit horrible fantastic #climate	#climate	472	positive
+happy amazing sequel average #movie	#movie	93	positive
+okay carbon update seen #climate	#climate	21	neutral
+fantastic wicket happy #cricket	#cricket	279	positive
+vote disappointed best news #election	#election	309	positive
+normal maybe summit average #climate	#climate	288	neutral
+wonderful heatwave fantastic normal #climate	#climate	420	positive
+good poor debate seen #election	#election	62	negative
+poll reading okay #election	#election	206	neutral
+love chatbot awesome #ai	#ai	168	positive
+summit awesome average #climate	#climate	471	neutral
+angry love automation #ai	#ai	333	negative
+hate reading sequel happy #movie	#movie	49	negative
+seen average chatbot excellent #ai	#ai	264	neutral
+love reading awesome battery #phone	#phone	212	positive
+vote news love great #election	#election	492	negative
+disappointed normal fantastic trailer #movie	#movie	164	negative
+today fantastic camera terrible #phone	#phone	367	positive
+reading terrible wicket poor #cricket	#cricket	122	negative
+update useless carbon poor #climate	#climate	144	negative
+actor useless seen fantastic #movie	#movie	249	negative
+poor news automation useless #ai	#ai	40	positive
+angry excellent update chatbot #ai	#ai	232	negative
+best sequel hate today #movie	#movie	347	negative
+news terrible trailer worst #movie	#movie	67	negative
+wonderful okay battery fantastic #phone	#phone	3	positive
+poll okay okay today #election	#election	428	neutral
+seen automation normal okay #ai	#ai	235	neutral
+captain maybe seen today #cricket	#cricket	478	neutral
+poor amazing okay captain #cricket	#cricket	304	positive
+reading seen camera #phone	#phone	26	neutral
+fantastic seen update captain #cricket	#cricket	67	neutral
+poll disappointed terrible #election	#election	225	positive
+worst reading happy heatwave #climate	#climate	355	positive
+best screen great maybe #phone	#phone	120	negative
+poll bad horrible #election	#election	277	negative
+average match excellent awful #cricket	#cricket	107	negative
+love carbon amazing #climate	#climate	318	positive
+excellent average trailer worst #movie	#movie	150	positive
+maybe terrible vote horrible #election	#election	459	negative
+disappointed battery update horrible #phone	#phone	94	negative
+screen news awful useless #phone	#phone	373	negative
+seen battery hate horrible #phone	#phone	327	neutral
+amazing angry news screen #phone	#phone	425	positive
+worst angry seen vote #election	#election	136	negative
+maybe seen captain normal #cricket	#cricket	17	neutral
+summit okay today maybe #climate	#climate	131	neutral
+good maybe battery amazing #phone	#phone	350	positive
+awful seen useless camera #phone	#phone	433	negative
+update wonderful disappointed debate #election	#election	98	negative
+best average sequel terrible #movie	#movie	375	negative
+reading screen today news #phone	#phone	240	neutral
+fantastic love camera #phone	#phone	89	positive
+worst best wicket reading #cricket	#cricket	10	positive
+happy poll worst reading #election	#election	397	positive
+happy love captain maybe #cricket	#cricket	172	positive
+update awesome excellent debate #election	#election	498	positive
+automation happy okay awesome #ai	#ai	307	positive
+poll news happy okay #election	#election	336	neutral
+update match reading #cricket	#cricket	292	neutral
+disappointed amazing battery update #phone	#phone	98	positive
+trailer normal awesome amazing #movie	#movie	318	positive
+summit awful amazing seen #climate	#climate	347	negative
+heatwave excellent fantastic reading #climate	#climate	215	positive
+camera normal good wonderful #phone	#phone	154	positive
+angry awful update captain #cricket	#cricket	40	negative
+normal average vote normal #election	#election	404	neutral
+poll average useless poor #election	#election	471	negative
+chatbot news good angry #ai	#ai	336	negative
+love today excellent vote #election	#election	134	positive
+seen terrible wonderful model #ai	#ai	101	positive
+disappointed update screen terrible #phone	#phone	118	negative
+bad disappointed actor update #movie	#movie	33	negative
+battery news best disappointed #phone	#phone	339	negative
+seen battery good fantastic #phone	#phone	153	positive
+model happy terrible #ai	#ai	62	negative
+captain today reading #cricket	#cricket	262	neutral
+reading normal trailer #movie	#movie	415	neutral
+camera amazing wonderful #phone	#phone	294	positive
+sequel average normal #movie	#movie	160	neutral
+actor amazing okay awful #movie	#movie	183	negative
+maybe awful wonderful summit #climate	#climate	155	positive
+camera average reading update #phone	#phone	195	neutral
+average amazing wonderful summit #climate	#climate	175	positive
+automation worst bad reading #ai	#ai	141	negative
+screen disappointed news awesome #phone	#phone	32	negative
+excellent debate horrible reading #election	#election	245	positive
+terrible vote great today #election	#election	49	positive
+automation update disappointed excellent #ai	#ai	91	negative
+hate sequel love okay #movie	#movie	49	positive
+okay match terrible best #cricket	#cricket	65	positive
+seen love vote excellent #election	#election	435	positive
+reading wonderful chatbot poor #ai	#ai	130	negative
+good awful seen wicket #cricket	#cricket	381	negative
+worst disappointed automation update #ai	#ai	196	negative
+camera useless reading terrible #phone	#phone	242	negative
+horrible average excellent match #cricket	#cricket	65	positive
+sequel fantastic average seen #movie	#movie	381	neutral
+disappointed bad seen sequel #movie	#movie	240	negative
+normal wonderful summit good #climate	#climate	412	positive
+average poll best love #election	#election	374	positive
+amazing reading great captain #cricket	#cricket	431	positive
+awesome seen fantastic actor #movie	#movie	92	positive
+bad angry actor maybe #movie	#movie	53	negative
+love wonderful normal battery #phone	#phone	426	positive
+poor normal wonderful screen #phone	#phone	465	negative
+camera poor okay angry #phone	#phone	30	negative
+love fantastic poll news #election	#election	404	positive
+battery great maybe amazing #phone	#phone	45	positive
+best reading match horrible #cricket	#cricket	96	positive
+heatwave love terrible news #climate	#climate	111	positive
+update good average match #cricket	#cricket	324	neutral
+normal news maybe wicket #cricket	#cricket	15	neutral
+fantastic update news match #cricket	#cricket	199	neutral
+angry battery fantastic today #phone	#phone	440	negative
+poll good best normal #election	#election	3	negative
+normal camera good great #phone	#phone	443	positive
+wicket love poor maybe #cricket	#cricket	388	negative
+okay good screen amazing #phone	#phone	402	neutral
+useless bad news heatwave #climate	#climate	197	negative
+okay seen poll #election	#election	416	neutral
+today best captain excellent #cricket	#cricket	183	positive
+poll update wonderful #election	#election	327	neutral
+news best carbon happy #climate	#climate	392	positive
+happy amazing model normal #ai	#ai	255	positive
+today carbon happy amazing #climate	#climate	164	positive
+sequel happy poor update #movie	#movie	487	positive
+debate reading horrible love #election	#election	202	positive
+normal vote worst hate #election	#election	124	negative
+poll maybe normal news #election	#election	358	negative
+maybe battery best maybe #phone	#phone	333	neutral
+reading normal happy actor #movie	#movie	471	neutral
+update update news automation #ai	#ai	331	neutral
+maybe wicket normal amazing #cricket	#cricket	218	neutral
+poll awesome news disappointed #election	#election	42	positive
+love model seen bad #ai	#ai	37	negative
+excellent good vote update #election	#election	458	positive
+reading wonderful great debate #election	#election	32	neutral
+worst excellent today poll #election	#election	261	positive
+maybe captain reading excellent #cricket	#cricket	167	neutral
+terrible screen awful okay #phone	#phone	131	negative
+awful maybe fantastic actor #movie	#movie	146	negative
+wicket today awful good #cricket	#cricket	396	negative
+maybe okay vote average #election	#election	343	neutral
+normal debate okay normal #election	#election	418	neutral
+actor good update maybe #movie	#movie	191	neutral
+normal automation terrible hate #ai	#ai	375	negative
+reading reading okay summit #climate	#climate	97	positive
+poor bad seen summit #climate	#climate	249	negative
+screen average love great #phone	#phone	500	positive
+disappointed maybe match great #cricket	#cricket	144	positive
+normal average news poll #election	#election	444	neutral
+vote worst average hate #election	#election	35	negative
+today good awful actor #movie	#movie	469	negative
+love carbon seen best #climate	#climate	149	positive
+good poll update useless #election	#election	110	neutral
+trailer wonderful useless news #movie	#movie	208	positive
+seen happy match #cricket	#cricket	100	negative
+normal amazing screen wonderful #phone	#phone	171	positive
+screen okay today normal #phone	#phone	342	neutral
+useless horrible wicket #cricket	#cricket	291	negative
+update model good fantastic #ai	#ai	72	positive
+average wicket news reading #cricket	#cricket	163	neutral
+automation seen happy excellent #ai	#ai	465	positive
+okay normal poll seen #election	#election	495	positive
+reading good chatbot today #ai	#ai	201	neutral
+poor amazing debate normal #election	#election	393	negative
+normal excellent battery terrible #phone	#phone	48	negative
+bad awful summit update #climate	#climate	260	negative
+amazing camera good #phone	#phone	303	positive
+update vote news #election	#election	346	neutral
+horrible hate reading sequel #movie	#movie	428	negative
+camera awesome good #phone	#phone	456	positive
+amazing maybe seen camera #phone	#phone	269	neutral
+love excellent okay battery #phone	#phone	320	positive
+worst seen match awful #cricket	#cricket	481	negative
+wonderful poll average useless #election	#election	390	negative
+update excellent wonderful wicket #cricket	#cricket	112	positive
+wicket bad angry update #cricket	#cricket	338	negative
+update captain average update #cricket	#cricket	473	neutral
+maybe amazing fantastic summit #climate	#climate	182	positive
+disappointed today hate automation #ai	#ai	356	positive
+sequel excellent average love #movie	#movie	422	positive
+seen poll normal today #election	#election	453	neutral
+average wonderful camera fantastic #phone	#phone	488	positive
+model update maybe okay #ai	#ai	472	neutral
+update normal battery #phone	#phone	368	neutral
+normal happy sequel angry #movie	#movie	426	neutral
+normal battery excellent awesome #phone	#phone	468	positive
+sequel horrible normal worst #movie	#movie	435	negative
+amazing automation love average #ai	#ai	189	positive
+normal normal camera maybe #phone	#phone	223	neutral
+love carbon great average #climate	#climate	309	positive
+terrible poll amazing news #election	#election	303	negative
+excellent heatwave horrible news #climate	#climate	177	positive
+today summit seen happy #climate	#climate	454	neutral
+debate disappointed hate average #election	#election	347	negative
+average wicket seen #cricket	#cricket	51	neutral
+vote awful great #election	#election	370	positive
+awesome actor love #movie	#movie	331	positive
+camera maybe okay okay #phone	#phone	406	neutral
+today sequel normal best #movie	#movie	241	neutral
+fantastic debate excellent normal #election	#election	212	positive
+poll angry fantastic normal #election	#election	244	positive
+average actor awful happy #movie	#movie	151	negative
+trailer normal fantastic best #movie	#movie	134	positive
+disappointed battery angry update #phone	#phone	249	negative
+seen worst sequel angry #movie	#movie	478	neutral
+normal bad model happy #ai	#ai	228	negative
+best hate news sequel #movie	#movie	54	negative
+fantastic today battery good #phone	#phone	208	positive
+worst average terrible vote #election	#election	210	negative
+poll normal terrible poor #election	#election	178	negative
+average chatbot reading today #ai	#ai	142	neutral
+today trailer maybe average #movie	#movie	426	neutral
+camera awful terrible seen #phone	#phone	160	negative
+useless worst battery okay #phone	#phone	451	negative
+reading summit okay #climate	#climate	214	neutral
+debate normal amazing happy #election	#election	456	positive
+maybe reading good heatwave #climate	#climate	179	neutral
+normal fantastic good trailer #movie	#movie	239	positive
+happy today model amazing #ai	#ai	295	positive
+awesome amazing heatwave news #climate	#climate	47	positive
+maybe hate worst automation #ai	#ai	138	negative
+good happy battery #phone	#phone	374	positive
+summit disappointed maybe best #climate	#climate	49	negative
+camera best normal happy #phone	#phone	330	positive
+news fantastic wonderful screen #phone	#phone	299	positive
+awesome horrible normal chatbot #ai	#ai	372	negative
+carbon news terrible angry #climate	#climate	264	negative
+disappointed bad match okay #cricket	#cricket	407	negative
+carbon amazing today good #climate	#climate	386	positive
+normal seen camera update #phone	#phone	9	neutral
+amazing news great trailer #movie	#movie	235	positive
+captain love seen best #cricket	#cricket	193	positive
+amazing terrible sequel #movie	#movie	443	negative
+update wicket average update #cricket	#cricket	416	neutral
+reading bad disappointed camera #phone	#phone	492	negative
+news poll good bad #election	#election	386	positive
+maybe hate battery worst #phone	#phone	381	negative
+captain awesome today good #cricket	#cricket	349	positive
+bad trailer news wonderful #movie	#movie	307	negative
+today update sequel maybe #movie	#movie	159	neutral
+normal update actor #movie	#movie	280	neutral
+average today today debate #election	#election	254	neutral
+bad camera disappointed news #phone	#phone	157	negative
+seen maybe camera #phone	#phone	144	neutral
+worst awful chatbot #ai	#ai	470	negative
+seen average okay match #cricket	#cricket	326	neutral
+today excellent debate good #election	#election	192	positive
+news wicket wonderful angry #cricket	#cricket	374	negative
+chatbot amazing update bad #ai	#ai	376	negative
+news chatbot amazing excellent #ai	#ai	97	positive
+terrible model wonderful #ai	#ai	156	positive
+maybe good amazing wicket #cricket	#cricket	214	positive
+good okay automation terrible #ai	#ai	324	negative
+awful camera angry update #phone	#phone	5	negative
+best captain excellent average #cricket	#cricket	315	positive
+news good awesome screen #phone	#phone	11	positive
+angry trailer okay poor #movie	#movie	354	negative
+wonderful reading love carbon #climate	#climate	220	positive
+news vote #election	#election	337	neutral
+average normal model okay #ai	#ai	315	neutral
+today seen normal chatbot #ai	#ai	288	neutral
+news bad trailer awesome #movie	#movie	373	negative
+good camera happy #phone	#phone	446	positive
+hate normal poor debate #election	#election	248	negative
+good update reading screen #phone	#phone	102	neutral
+excellent model wonderful maybe #ai	#ai	475	positive
+maybe maybe normal poll #election	#election	159	neutral
+automation seen update #ai	#ai	333	positive
+trailer happy average amazing #movie	#movie	335	positive
+hate awesome reading trailer #movie	#movie	204	negative
+screen love reading maybe #phone	#phone	324	neutral
+today okay seen trailer #movie	#movie	473	neutral
+average disappointed hate trailer #movie	#movie	71	negative
+fantastic happy chatbot seen #ai	#ai	457	positive
+summit normal normal #climate	#climate	317	neutral
+reading heatwave excellent normal #climate	#climate	314	neutral
+excellent poor match news #cricket	#cricket	48	negative
+screen seen excellent best #phone	#phone	248	positive
+angry sequel excellent #movie	#movie	402	positive
+okay fantastic actor news #movie	#movie	498	neutral
+today okay maybe match #cricket	#cricket	315	neutral
+hate terrible trailer news #movie	#movie	160	negative
+amazing trailer great today #movie	#movie	450	positive
+okay useless actor angry #movie	#movie	313	negative
+bad chatbot reading best #ai	#ai	452	positive
+love automation okay awesome #ai	#ai	212	positive
+debate good reading normal #election	#election	320	neutral
+amazing trailer normal fantastic #movie	#movie	193	positive
+reading wonderful captain terrible #cricket	#cricket	29	positive
+maybe terrible debate fantastic #election	#election	133	negative
+sequel excellent reading awesome #movie	#movie	471	positive
+useless update wicket hate #cricket	#cricket	247	negative
+normal happy trailer news #movie	#movie	198	neutral
+seen hate heatwave excellent #climate	#climate	203	negative
+news heatwave great okay #climate	#climate	407	neutral
+love fantastic chatbot #ai	#ai	318	positive
+seen trailer best excellent #movie	#movie	448	positive
+average great debate love #election	#election	173	positive
+best news great carbon #climate	#climate	2	positive
+poor seen bad match #cricket	#cricket	234	negative
+maybe happy screen update #phone	#phone	135	neutral
+disappointed news horrible carbon #climate	#climate	371	negative
+vote today okay update #election	#election	411	neutral
+terrible camera useless okay #phone	#phone	262	negative
+awesome carbon reading fantastic #climate	#climate	431	positive
+good awful camera update #phone	#phone	387	negative
+average trailer best update #movie	#movie	88	neutral
+average debate amazing poor #election	#election	427	negative
+screen okay bad worst #phone	#phone	258	negative
+okay update maybe match #cricket	#cricket	401	neutral
+excellent model happy average #ai	#ai	326	positive
+seen screen amazing love #phone	#phone	286	positive
+camera awful useless #phone	#phone	295	negative
+reading fantastic model angry #ai	#ai	76	positive
+news terrible hate chatbot #ai	#ai	447	negative
+terrible today wonderful camera #phone	#phone	103	negative
+automation poor average horrible #ai	#ai	248	negative
+disappointed model poor #ai	#ai	14	negative
+amazing okay poor heatwave #climate	#climate	435	positive
+maybe average poll #election	#election	462	neutral
+horrible camera normal bad #phone	#phone	473	negative
+awful bad heatwave maybe #climate	#climate	97	negative
+excellent maybe actor happy #movie	#movie	443	positive
+seen love poor sequel #movie	#movie	146	positive
+excellent automation seen best #ai	#ai	113	positive
+screen great reading wonderful #phone	#phone	159	positive
+maybe update model today #ai	#ai	275	positive
+trailer angry disappointed update #movie	#movie	238	negative
+seen trailer maybe wonderful #movie	#movie	257	positive
+reading disappointed battery useless #phone	#phone	486	neutral
+useless worst wicket reading #cricket	#cricket	89	negative
+news carbon good today #climate	#climate	92	neutral
+reading wonderful poll amazing #election	#election	24	positive
+disappointed okay terrible vote #election	#election	418	negative
+reading useless fantastic sequel #movie	#movie	300	positive
+disappointed hate today chatbot #ai	#ai	160	negative
+good wicket seen useless #cricket	#cricket	336	negative
+captain okay average today #cricket	#cricket	215	neutral
+reading carbon normal seen #climate	#climate	375	neutral
+awful news chatbot useless #ai	#ai	242	negative
+sequel today poor terrible #movie	#movie	194	negative
+news average battery okay #phone	#phone	180	neutral
+good awesome camera okay #phone	#phone	328	positive
+useless seen poor wicket #cricket	#cricket	35	negative
+update fantastic useless carbon #climate	#climate	107	negative
+heatwave love amazing today #climate	#climate	193	positive
+update screen happy average #phone	#phone	29	neutral
+okay okay wicket #cricket	#cricket	200	neutral
+today update screen reading #phone	#phone	398	neutral
+average average amazing captain #cricket	#cricket	40	neutral
+normal okay actor reading #movie	#movie	111	neutral
+heatwave reading reading #climate	#climate	155	neutral
+happy match poor #cricket	#cricket	467	positive
+useless maybe heatwave angry #climate	#climate	447	negative
+maybe terrible useless summit #climate	#climate	32	negative
+great seen chatbot happy #ai	#ai	227	positive
+best amazing wicket average #cricket	#cricket	135	positive
+news captain awesome #cricket	#cricket	493	neutral
+love seen match horrible #cricket	#cricket	13	positive
+summit today update reading #climate	#climate	306	neutral
+good captain bad maybe #cricket	#cricket	227	positive
+battery maybe bad awesome #phone	#phone	142	negative
+disappointed heatwave happy reading #climate	#climate	191	positive
+news okay normal vote #election	#election	196	neutral
+angry actor worst normal #movie	#movie	139	negative
+carbon awful worst #climate	#climate	133	negative
+great bad trailer maybe #movie	#movie	422	negative
+love wicket update maybe #cricket	#cricket	52	neutral
+captain awesome news useless #cricket	#cricket	494	negative
+love poll today awful #election	#election	42	positive
+best wicket seen great #cricket	#cricket	271	positive
+useless captain hate #cricket	#cricket	485	negative
+today trailer update today #movie	#movie	62	positive
+love bad camera average #phone	#phone	140	positive
+great maybe wonderful chatbot #ai	#ai	123	positive
+wonderful screen excellent average #phone	#phone	219	positive
+sequel awesome normal normal #movie	#movie	162	neutral
+actor update average okay #movie	#movie	239	neutral
+maybe okay awesome vote #election	#election	369	neutral
+disappointed screen maybe best #phone	#phone	6	negative
+today debate average update #election	#election	21	neutral
+poor hate average wicket #cricket	#cricket	268	negative
+best awesome update vote #election	#election	151	positive
+normal average debate update #election	#election	9	neutral
+match great happy #cricket	#cricket	19	positive
+seen hate worst debate #election	#election	15	negative
+angry worst heatwave normal #climate	#climate	130	negative
+hate wicket fantastic update #cricket	#cricket	48	negative
+fantastic average wonderful camera #phone	#phone	293	positive
+great today awesome actor #movie	#movie	233	positive
+model disappointed useless #ai	#ai	410	negative
+best normal wonderful summit #climate	#climate	338	positive
+average actor okay today #movie	#movie	303	neutral
+news happy excellent heatwave #climate	#climate	237	positive
+useless chatbot awful normal #ai	#ai	454	negative
+great news summit okay #climate	#climate	356	neutral
+useless worst battery #phone	#phone	53	negative
+horrible update carbon useless #climate	#climate	421	negative
+hate reading wicket wonderful #cricket	#cricket	55	positive
+happy today actor awesome #movie	#movie	360	positive
+excellent carbon best #climate	#climate	156	positive
+seen trailer okay news #movie	#movie	111	neutral
+hate screen wonderful #phone	#phone	476	positive
+disappointed best seen actor #movie	#movie	405	positive
+worst carbon today excellent #climate	#climate	288	negative
+awful normal wicket terrible #cricket	#cricket	376	negative
+battery useless awful #phone	#phone	189	negative
+excellent wicket average update #cricket	#cricket	70	neutral
+hate reading camera worst #phone	#phone	485	negative
+wonderful amazing okay screen #phone	#phone	12	positive
+okay wonderful awful trailer #movie	#movie	282	negative
+maybe trailer fantastic terrible #movie	#movie	459	negative
+heatwave worst poor news #climate	#climate	477	negative
+maybe vote average #election	#election	187	neutral
+update best summit useless #climate	#climate	90	positive
+reading best good wicket #cricket	#cricket	44	positive
+news average debate maybe #election	#election	387	neutral
+camera wonderful horrible today #phone	#phone	205	negative
+camera disappointed normal wonderful #phone	#phone	43	negative
+good reading summit wonderful #climate	#climate	187	positive
+normal vote news okay #election	#election	42	positive
+trailer wonderful okay great #movie	#movie	24	positive
+average useless poll horrible #election	#election	404	negative
+best excellent carbon seen #climate	#climate	342	positive
+reading fantastic trailer worst #movie	#movie	379	positive
+normal summit update #climate	#climate	409	neutral
+good captain bad #cricket	#cricket	130	positive
+wicket bad update good #cricket	#cricket	466	positive
+good great reading sequel #movie	#movie	26	positive
+love actor bad #movie	#movie	435	negative
+news wicket average #cricket	#cricket	373	neutral
+reading carbon okay awesome #climate	#climate	93	neutral
+reading camera today average #phone	#phone	236	neutral
+camera good reading excellent #phone	#phone	353	positive
+normal news today captain #cricket	#cricket	245	neutral
+today update heatwave normal #climate	#climate	14	neutral
+actor okay good happy #movie	#movie	491	positive
+horrible terrible trailer #movie	#movie	320	negative
+news okay chatbot #ai	#ai	192	neutral
+poll reading normal #election	#election	466	neutral
+reading poor good captain #cricket	#cricket	276	positive
+amazing carbon awesome average #climate	#climate	218	positive
+awful news summit best #climate	#climate	496	negative
+amazing good seen automation #ai	#ai	392	positive
+chatbot awesome excellent #ai	#ai	11	positive
+love disappointed captain average #cricket	#cricket	53	positive
+normal maybe model #ai	#ai	142	neutral
+news bad summit angry #climate	#climate	14	negative
+maybe worst excellent automation #ai	#ai	24	negative
+vote seen normal okay #election	#election	396	neutral
+today normal okay chatbot #ai	#ai	474	neutral
+maybe trailer awful angry #movie	#movie	482	negative
+debate okay excellent amazing #election	#election	251	positive
+awful love captain seen #cricket	#cricket	421	positive
+normal worst awful actor #movie	#movie	294	negative
+great match okay good #cricket	#cricket	311	positive
+amazing match today hate #cricket	#cricket	242	positive
+awesome sequel okay useless #movie	#movie	414	positive
+great maybe match wonderful #cricket	#cricket	119	positive
+debate love bad seen #election	#election	177	positive
+trailer seen angry amazing #movie	#movie	497	positive
+wicket maybe amazing useless #cricket	#cricket	253	negative
+seen model angry awesome #ai	#ai	319	negative
+love excellent maybe trailer #movie	#movie	108	positive
+heatwave seen angry hate #climate	#climate	430	negative
+worst trailer good okay #movie	#movie	50	positive
+okay normal average battery #phone	#phone	262	neutral
+normal useless chatbot bad #ai	#ai	469	negative
+chatbot useless terrible #ai	#ai	126	negative
+happy screen news horrible #phone	#phone	403	negative
+battery normal love great #phone	#phone	351	positive
+awesome best update debate #election	#election	99	positive
+terrible update match useless #cricket	#cricket	123	negative
+reading captain seen #cricket	#cricket	448	neutral
+reading angry excellent trailer #movie	#movie	432	positive
+okay battery average #phone	#phone	94	neutral
+chatbot today useless bad #ai	#ai	456	negative
+worst amazing trailer #movie	#movie	470	positive
+poll news bad angry #election	#election	491	negative
+bad useless automation normal #ai	#ai	298	negative
+today wonderful best heatwave #climate	#climate	496	positive
+trailer best happy #movie	#movie	44	positive
+average poor sequel hate #movie	#movie	281	negative
+normal debate today news #election	#election	228	neutral
+okay chatbot #ai	#ai	138	neutral
+angry reading heatwave horrible #climate	#climate	202	negative
+average wicket awful hate #cricket	#cricket	487	negative
+news love battery wonderful #phone	#phone	381	positive
+camera good seen excellent #phone	#phone	99	positive
+average excellent poll reading #election	#election	95	neutral
+captain awesome seen love #cricket	#cricket	119	positive
+debate wonderful seen good #election	#election	51	positive
+terrible disappointed summit news #climate	#climate	154	negative
+excellent sequel best #movie	#movie	219	positive
+summit happy average awesome #climate	#climate	346	positive
+sequel update happy news #movie	#movie	370	neutral
+heatwave happy worst #climate	#climate	105	negative
+wonderful maybe summit bad #climate	#climate	101	negative
+model awesome terrible okay #ai	#ai	423	positive
+vote bad worst #election	#election	202	negative
+awesome best sequel average #movie	#movie	220	positive
+worst fantastic news automation #ai	#ai	130	negative
+poor news worst battery #phone	#phone	277	negative
+normal captain #cricket	#cricket	202	neutral
+amazing debate awesome okay #election	#election	183	positive
+average captain great normal #cricket	#cricket	318	neutral
+reading seen okay wicket #cricket	#cricket	90	neutral
+fantastic awesome model today #ai	#ai	113	positive
+fantastic worst update vote #election	#election	5	positive
+excellent poor news chatbot #ai	#ai	320	positive
+excellent normal actor wonderful #movie	#movie	5	positive
+average seen average actor #movie	#movie	106	neutral
+disappointed average vote bad #election	#election	253	neutral
+average captain news love #cricket	#cricket	198	neutral
+news disappointed carbon angry #climate	#climate	399	negative
+seen excellent debate seen #election	#election	352	neutral
+okay normal summit maybe #climate	#climate	431	neutral
+reading poll fantastic great #election	#election	255	positive
+good awesome reading model #ai	#ai	67	positive
+wonderful fantastic maybe actor #movie	#movie	148	positive
+awesome average update carbon #climate	#climate	200	neutral
+fantastic great wicket news #cricket	#cricket	43	positive
+worst model update fantastic #ai	#ai	189	positive
+bad battery excellent okay #phone	#phone	423	negative
+hate poor today actor #movie	#movie	4	negative
+seen disappointed actor worst #movie	#movie	339	negative
+maybe awful love vote #election	#election	441	positive
+automation awesome poor seen #ai	#ai	111	negative
+screen terrible love #phone	#phone	415	negative
+news best good debate #election	#election	421	positive
+trailer amazing average happy #movie	#movie	128	positive
+good amazing wicket #cricket	#cricket	496	positive
+camera good best normal #phone	#phone	397	positive
+news trailer love great #movie	#movie	403	positive
+horrible carbon awesome reading #climate	#climate	477	negative
+okay news love battery #phone	#phone	367	neutral
+wonderful screen horrible #phone	#phone	263	positive
+amazing seen poll hate #election	#election	159	negative
+poor worst sequel update #movie	#movie	205	negative
+angry chatbot average good #ai	#ai	133	negative
+seen maybe seen battery #phone	#phone	16	neutral
+bad great average captain #cricket	#cricket	179	positive
+terrible awful chatbot okay #ai	#ai	48	negative
+today maybe today automation #ai	#ai	201	neutral
+captain news update news #cricket	#cricket	131	neutral
+normal worst wonderful battery #phone	#phone	133	positive
+update angry good summit #climate	#climate	463	positive
+poll awesome poor average #election	#election	185	positive
+news great news actor #movie	#movie	2	neutral
+carbon update #climate	#climate	193	neutral
+screen update horrible wonderful #phone	#phone	201	neutral
+update best fantastic captain #cricket	#cricket	442	positive
+happy captain amazing okay #cricket	#cricket	319	positive
+horrible love wicket today #cricket	#cricket	96	negative
+maybe update debate seen #election	#election	44	neutral
+match average worst angry #cricket	#cricket	221	negative
+vote angry horrible reading #election	#election	57	negative
+captain terrible happy normal #cricket	#cricket	500	negative
+maybe carbon news maybe #climate	#climate	361	neutral
+screen today today okay #phone	#phone	30	neutral
+normal battery average #phone	#phone	494	neutral
+captain news wonderful awesome #cricket	#cricket	60	positive
+best news love model #ai	#ai	168	positive
+bad reading actor hate #movie	#movie	411	negative
+terrible news angry match #cricket	#cricket	110	negative
+today horrible hate chatbot #ai	#ai	310	negative
+summit seen wonderful seen #climate	#climate	305	neutral
+automation update hate awful #ai	#ai	362	negative
+disappointed battery news horrible #phone	#phone	80	negative
+worst average battery poor #phone	#phone	396	negative
+today disappointed summit terrible #climate	#climate	232	negative
+reading hate battery disappointed #phone	#phone	21	negative
+fantastic poll today excellent #election	#election	224	positive
+news wonderful maybe wicket #cricket	#cricket	247	neutral
+okay news okay carbon #climate	#climate	223	neutral
+wonderful battery update excellent #phone	#phone	134	positive
+summit angry normal bad #climate	#climate	485	negative
+automation normal news reading #ai	#ai	186	neutral
+battery best poor seen #phone	#phone	46	negative
+great reading seen automation #ai	#ai	196	neutral
+terrible wonderful update automation #ai	#ai	104	negative
+okay happy vote love #election	#election	278	positive
+average normal summit #climate	#climate	450	neutral
+awesome debate happy #election	#election	131	positive
+average news screen maybe #phone	#phone	312	neutral
+bad normal heatwave best #climate	#climate	142	positive
+maybe okay chatbot #ai	#ai	295	neutral
+vote bad update awful #election	#election	104	negative
+reading today carbon #climate	#climate	333	neutral
+poor update horrible actor #movie	#movie	135	neutral
+poll awful horrible okay #election	#election	220	negative
+average today camera excellent #phone	#phone	114	neutral
+good reading captain great #cricket	#cricket	354	positive
+seen worst trailer awful #movie	#movie	398	positive
+captain angry maybe disappointed #cricket	#cricket	110	negative
+bad okay hate captain #cricket	#cricket	281	negative
+carbon normal horrible best #climate	#climate	179	positive
+fantastic awesome normal battery #phone	#phone	457	positive
+automation love average best #ai	#ai	163	positive
+battery fantastic terrible #phone	#phone	8	negative
+actor excellent happy normal #movie	#movie	202	positive
+today actor today #movie	#movie	258	neutral
+model disappointed seen awesome #ai	#ai	27	positive
+automation bad terrible update #ai	#ai	174	negative
+sequel poor awful seen #movie	#movie	227	negative
+seen match great best #cricket	#cricket	310	positive
+heatwave best angry maybe #climate	#climate	423	positive
+debate horrible excellent news #election	#election	217	positive
+horrible debate awful normal #election	#election	62	negative
+carbon okay okay normal #climate	#climate	239	neutral
+awful horrible update chatbot #ai	#ai	197	negative
+maybe wonderful useless heatwave #climate	#climate	351	negative
+automation hate today awful #ai	#ai	374	negative
+today okay summit okay #climate	#climate	282	neutral
+debate best happy #election	#election	281	positive
+match update maybe today #cricket	#cricket	218	neutral
+sequel normal fantastic best #movie	#movie	164	positive
+actor excellent today news #movie	#movie	95	neutral
+reading maybe heatwave seen #climate	#climate	463	neutral
+today chatbot news reading #ai	#ai	37	neutral
+debate excellent seen poor #election	#election	139	positive
+maybe worst angry heatwave #climate	#climate	499	negative
+update today okay automation #ai	#ai	178	neutral
+great love captain #cricket	#cricket	107	positive
+best normal useless carbon #climate	#climate	196	positive
+reading poll disappointed useless #election	#election	291	negative
+match normal news seen #cricket	#cricket	369	neutral
+normal wonderful trailer #movie	#movie	84	neutral
+excellent normal fantastic captain #cricket	#cricket	345	negative
+poll amazing useless #election	#election	372	positive
+average screen love excellent #phone	#phone	298	positive
+great normal reading carbon #climate	#climate	78	neutral
+love terrible news chatbot #ai	#ai	353	negative
+normal maybe seen heatwave #climate	#climate	97	neutral
+normal debate poor great #election	#election	93	positive
+average hate awful carbon #climate	#climate	71	negative
+seen match awful bad #cricket	#cricket	478	negative
+update news sequel #movie	#movie	10	neutral
+vote terrible disappointed okay #election	#election	453	negative
+fantastic maybe model worst #ai	#ai	464	negative
+best amazing screen #phone	#phone	314	positive
+today okay trailer #movie	#movie	193	neutral
+normal awful love carbon #climate	#climate	170	negative
+wicket seen fantastic awesome #cricket	#cricket	431	positive
+carbon average worst good #climate	#climate	180	negative
+amazing average normal captain #cricket	#cricket	122	neutral
+poor angry average chatbot #ai	#ai	152	neutral
+useless average amazing carbon #climate	#climate	272	negative
+awful screen normal wonderful #phone	#phone	157	negative
+normal fantastic excellent match #cricket	#cricket	292	positive
+best average amazing match #cricket	#cricket	456	positive
+news news summit #climate	#climate	272	neutral
+reading average okay heatwave #climate	#climate	330	neutral
+normal actor bad worst #movie	#movie	448	negative
+good maybe camera seen #phone	#phone	93	neutral
+disappointed okay bad battery #phone	#phone	286	negative
+excellent today wonderful actor #movie	#movie	346	positive
+hate trailer news bad #movie	#movie	48	positive
+update poor angry automation #ai	#ai	212	negative
+battery love great #phone	#phone	237	positive
+fantastic wonderful vote #election	#election	408	positive
+horrible debate maybe useless #election	#election	30	negative
+automation happy seen average #ai	#ai	123	neutral
+update excellent camera amazing #phone	#phone	420	positive
+wicket maybe great wonderful #cricket	#cricket	446	positive
+wonderful happy vote average #election	#election	61	positive
+reading happy model excellent #ai	#ai	78	positive
+excellent okay wonderful screen #phone	#phone	28	positive
+trailer disappointed awful #movie	#movie	420	negative
+chatbot update #ai	#ai	443	neutral
+happy average terrible captain #cricket	#cricket	437	positive
+vote bad okay horrible #election	#election	30	negative
+seen useless bad trailer #movie	#movie	302	negative
+reading today reading captain #cricket	#cricket	252	neutral
+awful normal actor horrible #movie	#movie	243	negative
+reading battery okay reading #phone	#phone	179	neutral
+best poor maybe chatbot #ai	#ai	139	negative
+reading vote today seen #election	#election	40	neutral
+match okay fantastic amazing #cricket	#cricket	341	positive
+camera great today best #phone	#phone	26	positive
+screen best news awesome #phone	#phone	26	positive
+hate debate good #election	#election	267	negative
+carbon maybe awesome excellent #climate	#climate	58	positive
+camera seen okay love #phone	#phone	62	neutral
+good vote wonderful update #election	#election	155	positive
+match amazing best seen #cricket	#cricket	20	positive
+disappointed match bad okay #cricket	#cricket	439	negative
+fantastic best carbon reading #climate	#climate	330	positive
+update reading camera normal #phone	#phone	379	neutral
+wicket useless average poor #cricket	#cricket	429	negative
+update camera wonderful amazing #phone	#phone	60	positive
+worst normal amazing poll #election	#election	194	negative
+today news chatbot okay #ai	#ai	165	neutral
+screen news horrible bad #phone	#phone	16	neutral
+terrible horrible model reading #ai	#ai	362	negative
+bad today camera disappointed #phone	#phone	451	negative
+good great debate #election	#election	459	positive
+news love vote wonderful #election	#election	36	positive
+update disappointed captain fantastic #cricket	#cricket	251	positive
+angry news disappointed actor #movie	#movie	300	negative
+amazing excellent camera normal #phone	#phone	72	negative
+today vote okay #election	#election	71	neutral
+wicket maybe worst amazing #cricket	#cricket	420	negative
+great good reading chatbot #ai	#ai	38	positive
+match news today reading #cricket	#cricket	336	neutral
+fantastic maybe poll wonderful #election	#election	472	positive
+normal hate poll angry #election	#election	303	negative
+amazing maybe actor hate #movie	#movie	374	negative
+battery great angry average #phone	#phone	96	negative
+bad trailer awesome #movie	#movie	31	positive
+okay seen poll today #election	#election	405	neutral
+love reading battery happy #phone	#phone	480	positive
+poll news seen update #election	#election	147	neutral
+worst update battery wonderful #phone	#phone	106	positive
+okay wonderful update match #cricket	#cricket	35	neutral
+debate worst news hate #election	#election	485	negative
+great fantastic match average #cricket	#cricket	200	negative
+fantastic maybe wicket awful #cricket	#cricket	260	positive
+automation today news #ai	#ai	440	neutral
+screen reading disappointed horrible #phone	#phone	326	negative
+happy fantastic vote today #election	#election	61	positive
+today camera normal #phone	#phone	6	neutral
+worst useless automation news #ai	#ai	135	negative
+maybe wicket today seen #cricket	#cricket	23	neutral
+amazing average heatwave best #climate	#climate	85	positive
+maybe happy great summit #climate	#climate	471	positive
+carbon reading news seen #climate	#climate	352	neutral
+reading okay seen heatwave #climate	#climate	244	neutral
+awful awesome average poll #election	#election	239	positive
+vote worst bad reading #election	#election	24	negative
+wonderful good screen update #phone	#phone	346	positive
+update fantastic excellent carbon #climate	#climate	126	positive
+reading wonderful heatwave awesome #climate	#climate	413	positive
+useless okay awesome chatbot #ai	#ai	202	negative
+normal carbon news seen #climate	#climate	192	neutral
+awful reading match bad #cricket	#cricket	238	negative
+trailer okay amazing horrible #movie	#movie	477	negative
+great wonderful trailer average #movie	#movie	95	positive
+actor amazing okay excellent #movie	#movie	85	positive
+terrible camera useless update #phone	#phone	203	negative
+average match okay wonderful #cricket	#cricket	143	neutral
+today horrible hate chatbot #ai	#ai	25	neutral
+trailer news okay seen #movie	#movie	232	neutral
+screen love today bad #phone	#phone	235	neutral
+great maybe terrible debate #election	#election	66	negative
+awful captain great news #cricket	#cricket	66	positive
+love debate today happy #election	#election	325	positive
+poor summit bad #climate	#climate	371	negative
+wonderful average captain reading #cricket	#cricket	127	neutral
+fantastic excellent summit average #climate	#climate	425	positive
+poll okay angry awful #election	#election	130	negative
+update actor poor awesome #movie	#movie	482	positive
+horrible normal amazing match #cricket	#cricket	91	positive
+useless actor great today #movie	#movie	226	positive
+poll seen today seen #election	#election	483	neutral
+trailer news worst bad #movie	#movie	13	negative
+happy fantastic sequel reading #movie	#movie	323	positive
+battery update maybe normal #phone	#phone	265	neutral
+today great angry screen #phone	#phone	41	negative
+love happy battery average #phone	#phone	280	positive
+best fantastic match update #cricket	#cricket	200	positive
+automation average news seen #ai	#ai	337	neutral
+news screen average #phone	#phone	8	neutral
+camera today hate terrible #phone	#phone	379	negative
+maybe update chatbot #ai	#ai	408	neutral
+good vote happy average #election	#election	150	positive
+horrible disappointed seen actor #movie	#movie	234	negative
+best average summit excellent #climate	#climate	203	positive
+average awesome hate camera #phone	#phone	144	negative
+good today poll news #election	#election	382	neutral
+excellent vote worst average #election	#election	195	positive
+captain useless great #cricket	#cricket	31	negative
+good reading carbon angry #climate	#climate	16	positive
+heatwave angry horrible news #climate	#climate	453	negative
+great awesome today debate #election	#election	70	positive
+happy today great battery #phone	#phone	338	positive
+wonderful horrible poll seen #election	#election	259	negative
+today average heatwave normal #climate	#climate	34	neutral
+bad update disappointed sequel #movie	#movie	155	negative
+today debate best #election	#election	192	neutral
+worst update useless battery #phone	#phone	247	negative
+trailer reading horrible worst #movie	#movie	197	negative
+wicket today amazing news #cricket	#cricket	216	neutral
+terrible today disappointed screen #phone	#phone	289	negative
+reading worst angry poll #election	#election	95	negative
+poor average poll terrible #election	#election	285	negative
+reading actor #movie	#movie	362	neutral
+poll average maybe today #election	#election	249	neutral
+excellent news update vote #election	#election	111	neutral
+good trailer seen average #movie	#movie	285	neutral
+fantastic worst summit #climate	#climate	363	negative
+chatbot poor normal awful #ai	#ai	332	negative
+bad seen match great #cricket	#cricket	416	positive
+trailer good news fantastic #movie	#movie	81	positive
+sequel poor worst #movie	#movie	209	negative
+today wicket average #cricket	#cricket	288	neutral
+useless bad seen captain #cricket	#cricket	470	negative
+useless okay summit disappointed #climate	#climate	484	negative
+worst update disappointed debate #election	#election	17	negative
+average amazing sequel news #movie	#movie	219	positive
+wicket worst angry news #cricket	#cricket	138	negative
+worst horrible screen okay #phone	#phone	216	negative
+battery okay good best #phone	#phone	393	positive
+great okay love trailer #movie	#movie	432	positive
+love screen wonderful #phone	#phone	179	positive
+match bad average poor #cricket	#cricket	32	positive
+maybe okay poll seen #election	#election	430	neutral
+normal seen sequel today #movie	#movie	342	neutral
+worst sequel great #movie	#movie	62	positive
+wicket today great normal #cricket	#cricket	282	neutral
+worst heatwave hate average #climate	#climate	107	negative
+good awful battery news #phone	#phone	295	positive
+best camera reading terrible #phone	#phone	74	negative
+hate match normal useless #cricket	#cricket	38	negative
+news okay wicket update #cricket	#cricket	90	neutral
+seen update okay camera #phone	#phone	497	neutral
+disappointed best okay match #cricket	#cricket	421	positive
+trailer awful great news #movie	#movie	487	negative
+seen debate today #election	#election	487	neutral
+match worst awful average #cricket	#cricket	142	negative
+automation today #ai	#ai	97	neutral
+wonderful captain love reading #cricket	#cricket	30	positive
+bad carbon fantastic #climate	#climate	10	positive
+poor average horrible heatwave #climate	#climate	436	negative
+average great carbon best #climate	#climate	400	positive
+update great actor wonderful #movie	#movie	91	positive
+hate normal happy debate #election	#election	18	positive
+okay fantastic hate screen #phone	#phone	319	negative
+hate happy automation reading #ai	#ai	447	positive
+debate maybe good bad #election	#election	191	positive
+okay chatbot excellent love #ai	#ai	162	positive
+wicket terrible maybe awful #cricket	#cricket	92	negative
+average automation normal today #ai	#ai	364	neutral
+terrible poll seen useless #election	#election	403	negative
+happy debate okay wonderful #election	#election	377	positive
+love good update heatwave #climate	#climate	170	positive
+horrible normal model love #ai	#ai	293	negative
+news trailer normal normal #movie	#movie	202	neutral
+captain worst horrible reading #cricket	#cricket	134	negative
+chatbot poor okay good #ai	#ai	59	positive
+wonderful battery excellent news #phone	#phone	240	positive
+heatwave excellent reading #climate	#climate	489	neutral
+carbon update poor amazing #climate	#climate	427	positive
+actor news reading best #movie	#movie	500	neutral
+seen maybe captain news #cricket	#cricket	49	neutral
+hate normal bad automation #ai	#ai	259	negative
+update screen normal maybe #phone	#phone	225	neutral
+average update summit best #climate	#climate	328	neutral
+summit happy amazing maybe #climate	#climate	365	positive
+bad news worst vote #election	#election	363	negative
+hate model useless okay #ai	#ai	248	negative
+maybe average debate #election	#election	76	neutral
+useless seen horrible match #cricket	#cricket	488	negative
+actor hate seen disappointed #movie	#movie	1	negative
+trailer okay reading amazing #movie	#movie	397	neutral
+model best amazing maybe #ai	#ai	234	positive
+hate bad debate seen #election	#election	159	negative
+today awesome great vote #election	#election	334	positive
+love update wonderful automation #ai	#ai	79	positive
+useless angry news trailer #movie	#movie	354	negative
+screen awesome excellent average #phone	#phone	488	positive
+today love best captain #cricket	#cricket	475	positive
+update sequel average #movie	#movie	32	neutral
+wonderful news today match #cricket	#cricket	271	neutral
+update useless horrible trailer #movie	#movie	394	negative
+wonderful reading match amazing #cricket	#cricket	37	positive
+okay summit maybe #climate	#climate	414	neutral
+poll okay seen news #election	#election	98	neutral
+okay poll disappointed hate #election	#election	221	negative
+amazing great summit seen #climate	#climate	463	positive
+camera excellent awful #phone	#phone	306	negative
+terrible amazing okay chatbot #ai	#ai	435	positive
+maybe happy love summit #climate	#climate	449	positive
+amazing match useless seen #cricket	#cricket	250	negative
+okay normal wicket #cricket	#cricket	430	neutral
+maybe today debate #election	#election	212	neutral
+average poll seen maybe #election	#election	494	neutral
+average poor captain hate #cricket	#cricket	185	negative
+chatbot useless reading bad #ai	#ai	376	negative
+angry trailer useless news #movie	#movie	40	negative
+trailer horrible awesome #movie	#movie	329	positive
+vote average wonderful awful #election	#election	345	negative
+match good great #cricket	#cricket	364	positive
+average reading carbon #climate	#climate	405	negative
+update news carbon okay #climate	#climate	158	neutral
+bad horrible battery update #phone	#phone	447	negative
+terrible excellent maybe debate #election	#election	249	positive
+awesome good maybe carbon #climate	#climate	10	positive
+happy hate automation okay #ai	#ai	298	negative
+horrible terrible okay automation #ai	#ai	354	negative
+reading love carbon #climate	#climate	105	neutral
+poll fantastic best today #election	#election	24	positive
+best debate hate maybe #election	#election	246	positive
+wicket reading best fantastic #cricket	#cricket	400	positive
+awesome excellent update trailer #movie	#movie	163	positive
+okay trailer normal #movie	#movie	93	neutral
+actor awesome wonderful update #movie	#movie	163	positive
+automation love update update #ai	#ai	445	neutral
+bad awesome sequel #movie	#movie	247	negative
+trailer useless disappointed maybe #movie	#movie	355	negative
+great summit poor today #climate	#climate	200	positive
+okay fantastic worst summit #climate	#climate	358	positive
+update wonderful excellent sequel #movie	#movie	445	positive
+battery amazing wonderful #phone	#phone	179	positive
+news summit average update #climate	#climate	388	neutral
+disappointed chatbot hate #ai	#ai	333	negative
+normal model okay #ai	#ai	192	neutral
+awesome poll angry today #election	#election	79	negative
+actor normal awful poor #movie	#movie	4	positive
+maybe actor normal #movie	#movie	259	neutral
+great news useless sequel #movie	#movie	163	negative
+maybe poll news best #election	#election	41	neutral
+today trailer update #movie	#movie	96	negative
+disappointed today heatwave fantastic #climate	#climate	292	positive
+normal update okay battery #phone	#phone	238	neutral
+best battery seen wonderful #phone	#phone	476	positive
+bad hate match reading #cricket	#cricket	351	negative
+average worst useless chatbot #ai	#ai	217	negative
+battery excellent best seen #phone	#phone	235	positive
+okay poor trailer bad #movie	#movie	111	negative
+worst love carbon today #climate	#climate	230	positive
+chatbot seen today #ai	#ai	453	neutral
+good love today screen #phone	#phone	82	negative
+excellent okay fantastic debate #election	#election	483	positive
+sequel horrible average useless #movie	#movie	248	positive
+carbon awful okay horrible #climate	#climate	59	negative
+maybe wicket best #cricket	#cricket	422	negative
+angry heatwave worst seen #climate	#climate	373	negative
+vote useless amazing reading #election	#election	9	positive
+update useless poor captain #cricket	#cricket	37	negative
+terrible battery update poor #phone	#phone	51	negative
+camera fantastic average wonderful #phone	#phone	402	positive
+carbon bad love news #climate	#climate	18	negative
+reading happy great match #cricket	#cricket	378	positive
+maybe heatwave today update #climate	#climate	1	neutral
+disappointed poll excellent seen #election	#election	441	negative
+reading excellent love actor #movie	#movie	331	positive
+awful news fantastic heatwave #climate	#climate	240	negative
+amazing poll fantastic average #election	#election	324	positive
+reading news maybe wicket #cricket	#cricket	209	neutral
+today carbon fantastic hate #climate	#climate	305	negative
+amazing okay chatbot good #ai	#ai	184	positive
+horrible bad trailer #movie	#movie	172	negative
+good disappointed model reading #ai	#ai	94	positive
+love poor screen #phone	#phone	42	positive
+maybe match okay seen #cricket	#cricket	146	neutral
+poor carbon horrible #climate	#climate	88	negative
+happy reading debate today #election	#election	403	neutral
+okay wonderful wicket #cricket	#cricket	500	neutral
+happy today love sequel #movie	#movie	59	positive
+battery today awesome great #phone	#phone	59	positive
+chatbot love maybe great #ai	#ai	380	positive
+seen match great worst #cricket	#cricket	471	negative
+actor excellent okay great #movie	#movie	115	positive
+seen best captain fantastic #cricket	#cricket	27	positive
+awful average love camera #phone	#phone	98	positive
+horrible great vote today #election	#election	443	negative
+poor normal happy chatbot #ai	#ai	453	positive
+news model okay normal #ai	#ai	332	neutral
+model awesome excellent news #ai	#ai	399	positive
+average good best screen #phone	#phone	449	neutral
+camera average good useless #phone	#phone	133	negative
+battery normal wonderful excellent #phone	#phone	217	positive
+update great awesome wicket #cricket	#cricket	475	positive
+trailer seen angry bad #movie	#movie	27	negative
+excellent worst okay automation #ai	#ai	438	negative
+heatwave fantastic maybe #climate	#climate	16	neutral
+happy carbon average #climate	#climate	147	neutral
+model useless happy maybe #ai	#ai	409	negative
+news awful vote terrible #election	#election	248	negative
+battery today good awesome #phone	#phone	254	positive
+sequel average seen today #movie	#movie	224	neutral
+today terrible bad heatwave #climate	#climate	487	negative
+trailer useless disappointed today #movie	#movie	76	negative
+angry normal amazing debate #election	#election	168	negative
+awful hate reading poll #election	#election	285	negative
+news okay today battery #phone	#phone	105	neutral
+screen update awesome great #phone	#phone	190	positive
+reading useless automation good #ai	#ai	106	positive
+update battery bad excellent #phone	#phone	265	negative
+normal poor vote terrible #election	#election	251	negative
+screen disappointed awful #phone	#phone	228	negative
+update okay model awesome #ai	#ai	250	neutral
+happy debate horrible okay #election	#election	70	positive
+chatbot good awful average #ai	#ai	450	positive
+disappointed match maybe awful #cricket	#cricket	318	negative
+seen okay wicket excellent #cricket	#cricket	487	negative
+news terrible amazing actor #movie	#movie	247	neutral
+okay average normal match #cricket	#cricket	377	neutral
+camera bad horrible update #phone	#phone	68	negative
+seen wicket best #cricket	#cricket	285	neutral
+trailer love disappointed reading #movie	#movie	449	positive
+vote average seen best #election	#election	303	neutral
+reading camera good amazing #phone	#phone	482	positive
+maybe awful sequel horrible #movie	#movie	294	negative
+useless happy update actor #movie	#movie	344	positive
+seen horrible useless camera #phone	#phone	228	positive
+update update wicket news #cricket	#cricket	175	neutral
+news normal summit seen #climate	#climate	223	neutral
+happy trailer angry news #movie	#movie	483	negative
+today terrible hate chatbot #ai	#ai	136	negative
+wonderful sequel excellent news #movie	#movie	13	positive
+average hate carbon horrible #climate	#climate	297	negative
+useless okay match fantastic #cricket	#cricket	492	negative
+news match useless hate #cricket	#cricket	54	negative
+update maybe camera fantastic #phone	#phone	178	neutral
+news okay screen maybe #phone	#phone	72	neutral
+amazing fantastic maybe poll #election	#election	60	positive
+bad update automation useless #ai	#ai	334	positive
+worst hate vote today #election	#election	345	negative
+reading average debate #election	#election	243	neutral
+normal horrible worst debate #election	#election	345	negative
+amazing best sequel update #movie	#movie	410	positive
+awful horrible debate #election	#election	443	negative
+great carbon today happy #climate	#climate	397	negative
+okay worst horrible match #cricket	#cricket	462	negative
+automation angry excellent #ai	#ai	47	positive
+camera news great seen #phone	#phone	50	neutral
+actor normal update average #movie	#movie	218	neutral
+reading poor great battery #phone	#phone	382	positive
+disappointed vote useless maybe #election	#election	248	negative
+today carbon reading #climate	#climate	198	neutral
+normal poor angry carbon #climate	#climate	195	negative
+hate maybe terrible model #ai	#ai	148	negative
+bad maybe model awful #ai	#ai	63	negative
+poll awful angry update #election	#election	227	negative
+news screen okay okay #phone	#phone	377	neutral
+news automation great happy #ai	#ai	467	positive
+good screen happy today #phone	#phone	408	positive
+debate reading terrible wonderful #election	#election	466	negative
+good average great captain #cricket	#cricket	14	negative
+disappointed chatbot awful update #ai	#ai	447	positive
+worst excellent news trailer #movie	#movie	77	negative
+poor carbon disappointed update #climate	#climate	316	negative
+okay vote excellent happy #election	#election	441	positive
+worst reading carbon poor #climate	#climate	436	negative
+love wonderful reading sequel #movie	#movie	141	positive
+love useless reading summit #climate	#climate	217	positive
+okay love wicket hate #cricket	#cricket	277	positive
+match average update okay #cricket	#cricket	163	neutral
+excellent amazing match reading #cricket	#cricket	382	positive
+terrible trailer great #movie	#movie	376	negative
+awesome wonderful match seen #cricket	#cricket	261	positive
+screen amazing worst today #phone	#phone	104	positive
+normal average battery reading #phone	#phone	179	neutral
+excellent happy sequel maybe #movie	#movie	359	positive
+poor debate terrible news #election	#election	123	negative
+normal maybe seen debate #election	#election	475	neutral
+news camera news okay #phone	#phone	182	neutral
+poll love good #election	#election	268	positive
+update love actor good #movie	#movie	437	positive
+summit terrible news awful #climate	#climate	346	negative
+great screen happy maybe #phone	#phone	453	positive
+best good actor #movie	#movie	69	positive
+awesome great battery #phone	#phone	113	positive
+okay seen trailer #movie	#movie	458	neutral
+horrible model disappointed #ai	#ai	308	negative
+update model reading okay #ai	#ai	161	neutral
+bad captain awful today #cricket	#cricket	138	negative
+good reading model disappointed #ai	#ai	310	negative
+excellent update carbon happy #climate	#climate	328	positive
+heatwave reading news seen #climate	#climate	76	neutral
+hate maybe camera angry #phone	#phone	173	negative
+captain great love news #cricket	#cricket	161	positive
+debate news wonderful good #election	#election	23	positive
+actor fantastic normal good #movie	#movie	215	positive
+update happy angry match #cricket	#cricket	7	positive
+wonderful debate excellent seen #election	#election	30	positive
+average captain excellent wonderful #cricket	#cricket	494	positive
+reading horrible debate bad #election	#election	354	negative
+love happy sequel news #movie	#movie	338	positive
+update match news okay #cricket	#cricket	296	neutral
+awful amazing normal heatwave #climate	#climate	329	positive
+today normal maybe wicket #cricket	#cricket	146	neutral
+poll best love #election	#election	469	positive
+wicket seen normal amazing #cricket	#cricket	499	positive
+summit okay maybe news #climate	#climate	342	neutral
+vote seen reading excellent #election	#election	225	neutral
+summit today seen average #climate	#climate	279	neutral
+maybe amazing trailer horrible #movie	#movie	228	negative
+summit today terrible disappointed #climate	#climate	168	negative
+news battery update normal #phone	#phone	394	neutral
+carbon poor okay horrible #climate	#climate	358	negative
+good maybe model angry #ai	#ai	39	negative
+actor awesome happy #movie	#movie	137	positive
+automation bad angry today #ai	#ai	228	negative
+average okay news sequel #movie	#movie	351	neutral
+battery hate reading love #phone	#phone	433	negative
+awful maybe worst camera #phone	#phone	123	negative
+vote update best average #election	#election	164	neutral
+news wonderful poll love #election	#election	62	neutral
+okay screen best hate #phone	#phone	226	positive
+hate automation angry #ai	#ai	364	negative
+awesome useless camera #phone	#phone	480	negative
+love best normal trailer #movie	#movie	372	positive
+trailer news fantastic excellent #movie	#movie	480	positive
+news excellent summit worst #climate	#climate	43	neutral
+terrible great vote today #election	#election	30	negative
+normal disappointed terrible captain #cricket	#cricket	500	negative
+okay trailer okay #movie	#movie	440	neutral
+useless normal best model #ai	#ai	176	negative
+love happy maybe heatwave #climate	#climate	442	positive
+maybe maybe battery #phone	#phone	494	neutral
+captain awful normal disappointed #cricket	#cricket	28	positive
+actor reading normal maybe #movie	#movie	7	neutral
+news amazing heatwave normal #climate	#climate	405	neutral
+amazing worst carbon #climate	#climate	400	positive
+heatwave okay reading news #climate	#climate	11	neutral
+news battery today #phone	#phone	497	neutral
+great love camera normal #phone	#phone	244	positive
+best useless wicket update #cricket	#cricket	276	negative
+terrible summit awful average #climate	#climate	138	negative
+excellent wicket average fantastic #cricket	#cricket	62	positive
+angry update debate good #election	#election	315	positive
+awful good update vote #election	#election	192	positive
+angry awful carbon today #climate	#climate	346	negative
+summit okay angry poor #climate	#climate	261	negative
+useless automation happy reading #ai	#ai	400	negative
+poor terrible okay vote #election	#election	90	negative
+great automation love #ai	#ai	225	positive
+wicket seen amazing terrible #cricket	#cricket	282	positive
+okay chatbot average maybe #ai	#ai	478	neutral
+normal chatbot good wonderful #ai	#ai	80	positive
+disappointed maybe automation hate #ai	#ai	18	negative
+best seen disappointed captain #cricket	#cricket	427	positive
+horrible poll bad normal #election	#election	246	negative
+excellent hate match #cricket	#cricket	331	negative
+love seen wonderful model #ai	#ai	10	positive
+vote today fantastic poor #election	#election	470	positive
+news angry horrible sequel #movie	#movie	484	negative
+actor fantastic bad reading #movie	#movie	7	positive
+heatwave love wonderful update #climate	#climate	104	positive
+love maybe wonderful screen #phone	#phone	225	positive
+okay reading match normal #cricket	#cricket	104	neutral
+useless okay debate terrible #election	#election	145	negative
+camera angry horrible reading #phone	#phone	443	negative
+useless today match awful #cricket	#cricket	270	negative
+amazing poor okay trailer #movie	#movie	398	positive
+okay today match fantastic #cricket	#cricket	237	neutral
+screen wonderful horrible okay #phone	#phone	302	positive
+bad fantastic news model #ai	#ai	209	positive
+awful vote reading worst #election	#election	473	negative
+match okay bad worst #cricket	#cricket	414	negative
+bad best automation normal #ai	#ai	130	negative
+excellent screen today reading #phone	#phone	167	neutral
+news okay good heatwave #climate	#climate	207	neutral
+love reading wicket good #cricket	#cricket	239	positive
+poll news poor fantastic #election	#election	377	negative
+debate awesome today bad #election	#election	101	negative
+terrible poor summit seen #climate	#climate	186	negative
+match disappointed awful #cricket	#cricket	388	positive
+love carbon news #climate	#climate	274	neutral
+news seen maybe chatbot #ai	#ai	330	neutral
+excellent wonderful heatwave seen #climate	#climate	174	positive
+screen worst okay awful #phone	#phone	454	negative
+model amazing great okay #ai	#ai	284	positive
+screen amazing awesome news #phone	#phone	184	positive
+camera fantastic good reading #phone	#phone	139	positive
+best news match wonderful #cricket	#cricket	466	positive
+trailer reading maybe #movie	#movie	31	neutral
+vote maybe awful wonderful #election	#election	149	negative
+chatbot happy reading hate #ai	#ai	303	negative
+battery maybe poor worst #phone	#phone	454	negative
+news fantastic camera maybe #phone	#phone	201	neutral
+worst horrible model #ai	#ai	411	negative
+worst trailer news terrible #movie	#movie	109	negative
+angry today horrible debate #election	#election	190	negative
+poor awful vote reading #election	#election	263	negative
+love camera normal reading #phone	#phone	313	neutral
+awesome okay wonderful chatbot #ai	#ai	305	positive
+update chatbot today update #ai	#ai	331	neutral
+horrible actor happy normal #movie	#movie	138	positive
+bad sequel seen useless #movie	#movie	266	negative
+maybe update screen maybe #phone	#phone	19	neutral
+reading hate bad sequel #movie	#movie	32	negative
+good chatbot great okay #ai	#ai	307	positive
+angry horrible trailer maybe #movie	#movie	34	negative
+carbon fantastic best #climate	#climate	155	positive
+fantastic okay maybe sequel #movie	#movie	418	neutral
+normal average captain best #cricket	#cricket	83	neutral
+reading vote amazing bad #election	#election	499	positive
+maybe automation horrible useless #ai	#ai	131	negative
+fantastic update wicket great #cricket	#cricket	480	positive
+fantastic average disappointed battery #phone	#phone	377	negative
+reading angry camera bad #phone	#phone	134	negative
+poll average update #election	#election	125	neutral
+excellent maybe actor bad #movie	#movie	67	negative
+update normal normal model #ai	#ai	494	neutral
+good carbon okay amazing #climate	#climate	489	positive
+excellent captain fantastic average #cricket	#cricket	304	positive
+excellent normal seen debate #election	#election	246	negative
+maybe worst debate poor #election	#election	387	negative
+horrible bad today sequel #movie	#movie	259	negative
+maybe camera okay today #phone	#phone	466	positive
+worst update hate model #ai	#ai	120	negative
+maybe trailer normal #movie	#movie	316	positive
+terrible actor angry update #movie	#movie	358	negative
+seen okay trailer normal #movie	#movie	35	neutral
+okay bad actor worst #movie	#movie	143	neutral
+love battery okay fantastic #phone	#phone	30	positive
+poor reading battery hate #phone	#phone	445	negative
+disappointed actor news poor #movie	#movie	393	negative
+screen hate worst news #phone	#phone	12	negative
+awful captain hate news #cricket	#cricket	404	positive
+average great trailer poor #movie	#movie	489	negative
+good love okay debate #election	#election	395	positive
+seen useless angry automation #ai	#ai	273	negative
+best update reading screen #phone	#phone	88	neutral
+update wicket maybe #cricket	#cricket	114	neutral
+horrible love okay trailer #movie	#movie	317	negative
+carbon awful happy seen #climate	#climate	500	negative
+worst actor useless #movie	#movie	203	negative
+hate maybe automation worst #ai	#ai	477	negative
+happy carbon reading news #climate	#climate	154	neutral
+update debate happy #election	#election	284	neutral
+average wicket amazing fantastic #cricket	#cricket	206	positive
+poll reading horrible best #election	#election	303	positive
+horrible update hate actor #movie	#movie	100	negative
+captain reading wonderful amazing #cricket	#cricket	159	positive
+terrible useless maybe battery #phone	#phone	259	positive
+love trailer reading poor #movie	#movie	173	negative
+great news horrible debate #election	#election	22	positive
+today useless camera angry #phone	#phone	268	negative
+poll update #election	#election	481	neutral
+reading average average trailer #movie	#movie	249	neutral
+sequel maybe useless wonderful #movie	#movie	332	positive
+maybe poll fantastic #election	#election	209	neutral
+hate fantastic maybe model #ai	#ai	134	negative
+angry poor debate today #election	#election	41	negative
+awful carbon news excellent #climate	#climate	359	positive
+sequel poor okay love #movie	#movie	2	positive
+news love fantastic poll #election	#election	272	positive
+okay fantastic awesome camera #phone	#phone	18	positive
+bad news great sequel #movie	#movie	233	negative
+angry vote poor average #election	#election	448	negative
+fantastic reading carbon wonderful #climate	#climate	175	positive
+seen today best wicket #cricket	#cricket	352	neutral
+excellent fantastic actor seen #movie	#movie	273	positive
+useless today actor disappointed #movie	#movie	368	negative
+chatbot normal news update #ai	#ai	132	neutral
+reading reading news debate #election	#election	323	neutral
+horrible poor news trailer #movie	#movie	428	negative
+summit excellent love seen #climate	#climate	385	positive
+news update wicket #cricket	#cricket	400	neutral
+normal awesome bad summit #climate	#climate	428	negative
+awful awesome news battery #phone	#phone	237	negative
+awful captain hate #cricket	#cricket	92	neutral
+awesome today sequel wonderful #movie	#movie	347	neutral
+news great worst sequel #movie	#movie	452	positive
+amazing bad news debate #election	#election	115	negative
+heatwave maybe disappointed good #climate	#climate	112	positive
+angry wicket worst #cricket	#cricket	286	negative
+chatbot seen horrible disappointed #ai	#ai	189	negative
+today today okay chatbot #ai	#ai	148	neutral
+update vote wonderful terrible #election	#election	432	positive
+captain love amazing #cricket	#cricket	325	positive
+maybe wicket bad happy #cricket	#cricket	87	positive
+worst today summit wonderful #climate	#climate	210	negative
+update happy good debate #election	#election	96	positive
+automation awesome update okay #ai	#ai	477	neutral
+amazing happy poll today #election	#election	79	positive
+reading summit awful great #climate	#climate	112	positive
+summit reading excellent love #climate	#climate	106	positive
+maybe today sequel wonderful #movie	#movie	176	positive
+okay love battery awesome #phone	#phone	368	positive
+actor wonderful great reading #movie	#movie	382	positive
+normal poll bad disappointed #election	#election	215	negative
+okay wonderful happy sequel #movie	#movie	500	positive
+seen happy angry trailer #movie	#movie	244	positive
+awesome terrible model normal #ai	#ai	83	positive
+best actor happy news #movie	#movie	235	neutral
+normal heatwave hate happy #climate	#climate	334	negative
+chatbot okay great wonderful #ai	#ai	145	positive
+summit happy okay fantastic #climate	#climate	111	positive
+fantastic model horrible #ai	#ai	61	negative
+wonderful captain best okay #cricket	#cricket	433	positive
+model angry awesome reading #ai	#ai	18	positive
+average average battery amazing #phone	#phone	368	neutral
+automation maybe today average #ai	#ai	302	neutral
+hate maybe automation useless #ai	#ai	229	negative
+disappointed captain maybe happy #cricket	#cricket	320	positive
+normal bad carbon poor #climate	#climate	241	positive
+screen update news news #phone	#phone	97	positive
+trailer horrible awful okay #movie	#movie	301	negative
+poor fantastic captain update #cricket	#cricket	319	positive
+update automation fantastic news #ai	#ai	174	negative
+maybe today match okay #cricket	#cricket	179	negative
+wicket terrible maybe bad #cricket	#cricket	312	negative
+bad model great #ai	#ai	489	positive
+trailer news angry love #movie	#movie	181	negative
+disappointed sequel awful okay #movie	#movie	451	negative
+camera worst disappointed normal #phone	#phone	390	negative
+great okay trailer worst #movie	#movie	12	positive
+today carbon wonderful angry #climate	#climate	367	positive
+model useless awful average #ai	#ai	92	negative
+fantastic today excellent summit #climate	#climate	230	positive
+wicket worst great #cricket	#cricket	462	positive
+excellent useless poll #election	#election	363	negative
+heatwave news happy amazing #climate	#climate	57	positive
+okay camera maybe #phone	#phone	433	neutral
+seen camera maybe #phone	#phone	99	neutral
+angry maybe useless heatwave #climate	#climate	363	negative
+love news vote useless #election	#election	183	positive
+worst reading automation useless #ai	#ai	251	negative
+news actor excellent love #movie	#movie	219	positive
+disappointed okay hate camera #phone	#phone	34	negative
+match normal bad horrible #cricket	#cricket	491	negative
+best bad actor #movie	#movie	15	negative
+love model reading angry #ai	#ai	424	negative
+news poll news #election	#election	337	neutral
+chatbot average update today #ai	#ai	174	neutral
+maybe horrible good actor #movie	#movie	17	positive
+today horrible wicket angry #cricket	#cricket	139	negative
+excellent debate news #election	#election	281	neutral
+okay wicket happy bad #cricket	#cricket	325	positive
+heatwave news seen update #climate	#climate	245	neutral
+great heatwave horrible update #climate	#climate	463	positive
+automation update angry terrible #ai	#ai	220	negative
+camera average horrible good #phone	#phone	52	positive
+happy maybe good camera #phone	#phone	401	positive
+news disappointed awesome heatwave #climate	#climate	285	positive
+maybe automation great best #ai	#ai	200	positive
+wonderful update awesome wicket #cricket	#cricket	16	positive
+useless fantastic news chatbot #ai	#ai	189	negative
+disappointed heatwave seen happy #climate	#climate	120	positive
+screen useless reading bad #phone	#phone	71	negative
+average love trailer happy #movie	#movie	174	positive
+model wonderful average #ai	#ai	469	neutral
+chatbot excellent bad maybe #ai	#ai	495	positive
+chatbot update disappointed bad #ai	#ai	55	negative
+maybe amazing model horrible #ai	#ai	33	positive
+average maybe okay screen #phone	#phone	422	neutral
+heatwave great excellent seen #climate	#climate	252	positive
+fantastic okay wonderful vote #election	#election	346	positive
+summit useless poor okay #climate	#climate	349	negative
+awful bad screen okay #phone	#phone	397	negative
+horrible news angry heatwave #climate	#climate	448	negative
+awesome trailer average happy #movie	#movie	244	negative
+good normal chatbot average #ai	#ai	131	neutral
+great okay automation reading #ai	#ai	394	neutral
+normal poor wonderful trailer #movie	#movie	139	negative
+match news love poor #cricket	#cricket	496	negative
+fantastic vote love today #election	#election	30	positive
+horrible chatbot wonderful okay #ai	#ai	98	positive
+reading awesome screen awful #phone	#phone	398	positive
+excellent okay wonderful trailer #movie	#movie	358	positive
+okay carbon great happy #climate	#climate	172	positive
+wonderful average excellent automation #ai	#ai	290	positive
+heatwave best awful maybe #climate	#climate	264	negative
+average chatbot excellent fantastic #ai	#ai	94	positive
+okay best model good #ai	#ai	204	positive
+maybe summit news #climate	#climate	318	neutral
+camera seen fantastic angry #phone	#phone	325	positive
+amazing news great vote #election	#election	107	positive
+normal heatwave useless worst #climate	#climate	298	negative
+maybe battery great #phone	#phone	164	neutral
+actor angry happy okay #movie	#movie	435	negative
+poll best happy #election	#election	79	positive
+awesome actor average bad #movie	#movie	59	negative
+best automation normal #ai	#ai	354	neutral
+fantastic debate #election	#election	233	neutral
+useless hate news trailer #movie	#movie	53	negative
+excellent normal amazing poll #election	#election	167	positive
+fantastic update model today #ai	#ai	214	neutral
+update average captain love #cricket	#cricket	191	neutral
+chatbot maybe wonderful normal #ai	#ai	393	neutral
+update hate amazing camera #phone	#phone	14	negative
+happy best maybe vote #election	#election	248	positive
+news screen seen #phone	#phone	271	neutral
+seen awful useless poll #election	#election	128	negative
+update amazing disappointed battery #phone	#phone	343	positive
+battery hate reading useless #phone	#phone	387	negative
+match maybe average okay #cricket	#cricket	385	neutral
+angry okay wicket excellent #cricket	#cricket	248	negative
+amazing heatwave horrible #climate	#climate	72	negative
+match best news #cricket	#cricket	430	neutral
+wonderful update summit angry #climate	#climate	57	negative
+okay match reading update #cricket	#cricket	421	positive
+worst awful average poll #election	#election	481	negative
+average screen seen #phone	#phone	471	neutral
+automation okay maybe #ai	#ai	95	neutral
+update camera amazing news #phone	#phone	200	neutral
+summit amazing best reading #climate	#climate	449	positive
+chatbot fantastic wonderful okay #ai	#ai	108	positive
+terrible debate awesome maybe #election	#election	174	positive
+today today model update #ai	#ai	292	neutral
+love reading sequel terrible #movie	#movie	239	negative
+average amazing camera awful #phone	#phone	14	negative
+news amazing today poll #election	#election	12	neutral
+great seen angry wicket #cricket	#cricket	117	positive
+great poll reading excellent #election	#election	472	positive
+maybe today heatwave reading #climate	#climate	339	neutral
+sequel today angry awful #movie	#movie	56	negative
+normal poll update reading #election	#election	195	neutral
+best okay happy battery #phone	#phone	318	positive
+horrible battery angry average #phone	#phone	160	negative
+angry news sequel bad #movie	#movie	200	positive
+useless model reading good #ai	#ai	182	positive
+update seen update trailer #movie	#movie	248	negative
+worst bad today heatwave #climate	#climate	476	negative
+screen awful happy average #phone	#phone	189	negative
+seen debate wonderful excellent #election	#election	310	positive
+happy today summit #climate	#climate	129	neutral
+hate news captain angry #cricket	#cricket	325	negative
+actor today best worst #movie	#movie	341	negative
+today trailer update normal #movie	#movie	25	neutral
+maybe excellent heatwave okay #climate	#climate	90	neutral
+today summit wonderful horrible #climate	#climate	69	positive
+battery awesome good #phone	#phone	150	positive
+love fantastic update chatbot #ai	#ai	320	positive
+love news vote awful #election	#election	34	positive
+normal carbon normal #climate	#climate	394	neutral
+disappointed maybe horrible trailer #movie	#movie	355	negative
+hate average debate fantastic #election	#election	164	positive
+love maybe automation awesome #ai	#ai	367	positive
+battery good news amazing #phone	#phone	120	positive
+great average okay carbon #climate	#climate	138	neutral
+model okay good best #ai	#ai	271	positive
+debate amazing okay awesome #election	#election	174	positive
+update match maybe #cricket	#cricket	287	neutral
+update today today debate #election	#election	186	positive
+seen poll news #election	#election	223	neutral
+screen excellent best news #phone	#phone	34	positive
+model today excellent maybe #ai	#ai	279	neutral
+update hate model amazing #ai	#ai	80	negative
+useless awesome poll #election	#election	454	positive
+great normal news captain #cricket	#cricket	443	neutral
+reading news seen heatwave #climate	#climate	161	neutral
+fantastic normal excellent trailer #movie	#movie	183	positive
+terrible battery reading excellent #phone	#phone	194	positive
+terrible update angry trailer #movie	#movie	301	negative
+captain okay horrible useless #cricket	#cricket	306	negative
+model poor news awful #ai	#ai	171	positive
+bad battery useless seen #phone	#phone	124	negative
+horrible sequel okay good #movie	#movie	136	negative
+best vote news love #election	#election	330	positive
+average automation worst awful #ai	#ai	263	negative
+love news heatwave today #climate	#climate	150	neutral
+okay great vote best #election	#election	429	positive
+awful captain useless today #cricket	#cricket	41	negative
+maybe useless horrible actor #movie	#movie	70	negative
+chatbot disappointed update fantastic #ai	#ai	53	positive
+fantastic wonderful poll #election	#election	182	positive
+bad captain useless maybe #cricket	#cricket	210	negative
+bad update happy debate #election	#election	360	positive
+summit update love reading #climate	#climate	50	neutral
+awesome poll horrible today #election	#election	83	negative
+love seen excellent match #cricket	#cricket	306	positive
+best okay camera love #phone	#phone	96	positive
+update amazing actor good #movie	#movie	177	positive
+poor normal useless summit #climate	#climate	210	negative
+bad excellent today match #cricket	#cricket	345	positive
+okay awesome vote happy #election	#election	407	positive
+actor reading bad awful #movie	#movie	221	negative
+heatwave happy maybe great #climate	#climate	298	positive
+normal awesome useless trailer #movie	#movie	190	positive
+news wicket awful horrible #cricket	#cricket	110	negative
+best reading camera horrible #phone	#phone	137	negative
+awesome okay captain fantastic #cricket	#cricket	71	positive
+summit seen fantastic normal #climate	#climate	442	neutral
+happy today fantastic debate #election	#election	105	positive
+happy seen amazing camera #phone	#phone	199	positive
+love reading best model #ai	#ai	230	positive
+best heatwave awesome normal #climate	#climate	62	positive
+average worst disappointed wicket #cricket	#cricket	312	negative
+okay automation #ai	#ai	395	neutral
+average happy actor excellent #movie	#movie	453	positive
+sequel best update good #movie	#movie	345	positive
+today good worst carbon #climate	#climate	350	negative
+trailer fantastic happy reading #movie	#movie	78	positive
+okay sequel great bad #movie	#movie	302	negative
+summit okay best bad #climate	#climate	193	negative
+seen chatbot news best #ai	#ai	432	positive
+good great normal trailer #movie	#movie	20	positive
+model amazing update maybe #ai	#ai	62	neutral
+great okay best camera #phone	#phone	472	positive
+poor terrible average trailer #movie	#movie	150	negative
+seen angry poll excellent #election	#election	78	negative
+chatbot maybe great awesome #ai	#ai	250	positive
+okay heatwave seen okay #climate	#climate	89	neutral
+reading carbon fantastic amazing #climate	#climate	326	positive
+angry news carbon disappointed #climate	#climate	266	negative
+update best amazing battery #phone	#phone	175	positive
+great actor okay okay #movie	#movie	283	neutral
+excellent heatwave seen awful #climate	#climate	417	negative
+awful wicket okay bad #cricket	#cricket	246	negative
+normal useless chatbot terrible #ai	#ai	448	negative
+update great useless actor #movie	#movie	32	positive
+terrible okay wonderful automation #ai	#ai	74	negative
+screen seen okay #phone	#phone	158	neutral
+vote disappointed horrible seen #election	#election	343	negative
+seen captain happy great #cricket	#cricket	446	positive
+model news reading seen #ai	#ai	234	neutral
+poor awful average summit #climate	#climate	60	negative
+love reading model today #ai	#ai	410	neutral
+awful hate today debate #election	#election	54	negative
+good news poll excellent #election	#election	456	positive
+wonderful normal captain today #cricket	#cricket	110	neutral
+terrible useless okay captain #cricket	#cricket	438	negative
+amazing love model maybe #ai	#ai	404	positive
+disappointed okay vote horrible #election	#election	440	negative
+terrible awesome wicket seen #cricket	#cricket	366	positive
+angry seen excellent sequel #movie	#movie	376	negative
+reading news normal debate #election	#election	377	neutral
+bad update terrible camera #phone	#phone	361	negative
+battery excellent best news #phone	#phone	22	positive
+okay screen today #phone	#phone	197	neutral
+bad normal wicket happy #cricket	#cricket	3	neutral
+average chatbot okay #ai	#ai	294	neutral
+debate terrible poor news #election	#election	52	negative
+heatwave angry today horrible #climate	#climate	446	negative
+camera awesome horrible news #phone	#phone	175	negative
+good normal disappointed heatwave #climate	#climate	48	negative
+wicket seen average update #cricket	#cricket	212	neutral
+reading news reading sequel #movie	#movie	463	neutral
+maybe reading news captain #cricket	#cricket	279	neutral
+update seen maybe sequel #movie	#movie	127	neutral
+excellent match best average #cricket	#cricket	323	positive
+worst chatbot useless update #ai	#ai	383	negative
+wonderful seen automation love #ai	#ai	471	positive
+update fantastic love vote #election	#election	281	positive
+best carbon good maybe #climate	#climate	444	positive
+awful seen useless heatwave #climate	#climate	390	negative
+maybe update screen #phone	#phone	449	neutral
+happy average horrible match #cricket	#cricket	364	positive
+sequel okay wonderful #movie	#movie	229	neutral
+camera today awesome disappointed #phone	#phone	350	positive
+seen disappointed captain useless #cricket	#cricket	500	positive
+average actor fantastic happy #movie	#movie	293	positive
+best great news camera #phone	#phone	253	positive
+normal disappointed captain terrible #cricket	#cricket	300	negative
+battery today update normal #phone	#phone	398	neutral
+carbon best awesome #climate	#climate	403	positive
+best love model news #ai	#ai	0	positive
+good trailer best #movie	#movie	307	neutral
+wonderful seen sequel average #movie	#movie	272	neutral
+wicket awful excellent seen #cricket	#cricket	132	positive
+seen happy chatbot fantastic #ai	#ai	77	positive
+news average actor reading #movie	#movie	346	negative
+awesome best camera maybe #phone	#phone	125	positive
+horrible poor heatwave update #climate	#climate	52	negative
+useless camera today awesome #phone	#phone	472	positive
+reading wonderful carbon useless #climate	#climate	45	positive
+news model maybe #ai	#ai	403	neutral
+summit excellent love seen #climate	#climate	255	positive
+poll good wonderful reading #election	#election	206	positive
+debate average update news #election	#election	13	neutral
+poor update summit angry #climate	#climate	315	negative
+today seen news model #ai	#ai	249	neutral
+today okay chatbot news #ai	#ai	193	neutral
+sequel terrible angry #movie	#movie	187	positive
+worst average awful carbon #climate	#climate	392	negative
+love update screen great #phone	#phone	57	positive
+model maybe hate angry #ai	#ai	203	negative
+average okay debate seen #election	#election	76	positive
+excellent actor good #movie	#movie	157	positive
+average battery news okay #phone	#phone	426	neutral
+bad reading useless wicket #cricket	#cricket	221	negative
+excellent model love #ai	#ai	474	positive
+news average carbon seen #climate	#climate	413	neutral
+trailer worst awesome #movie	#movie	106	positive
+awesome amazing wicket #cricket	#cricket	490	positive
+love captain excellent #cricket	#cricket	138	positive
+love news debate #election	#election	446	neutral
+reading terrible bad model #ai	#ai	283	negative
+wicket useless disappointed seen #cricket	#cricket	306	negative
+useless chatbot good average #ai	#ai	49	negative
+seen useless wicket poor #cricket	#cricket	176	negative
+horrible battery average hate #phone	#phone	394	negative
+summit maybe fantastic great #climate	#climate	338	positive
+reading best horrible vote #election	#election	224	positive
+normal okay update screen #phone	#phone	459	neutral
+amazing excellent trailer #movie	#movie	341	positive
+reading reading awesome camera #phone	#phone	350	neutral
+normal excellent today wicket #cricket	#cricket	304	neutral
+camera hate good #phone	#phone	421	negative
+summit update happy disappointed #climate	#climate	118	positive
+fantastic vote best seen #election	#election	74	positive
+hate reading disappointed actor #movie	#movie	440	negative
+debate excellent reading today #election	#election	361	neutral
+battery awesome today normal #phone	#phone	158	neutral
+trailer disappointed reading awful #movie	#movie	96	negative
+summit today maybe reading #climate	#climate	181	neutral
+amazing good camera #phone	#phone	41	positive
+poor seen trailer great #movie	#movie	386	positive
+maybe camera seen #phone	#phone	352	neutral
+great normal excellent poll #election	#election	497	positive
+news today actor today #movie	#movie	298	neutral
+great maybe wicket fantastic #cricket	#cricket	211	positive
+today sequel wonderful horrible #movie	#movie	392	positive
+automation seen poor great #ai	#ai	288	positive
+normal excellent trailer best #movie	#movie	223	positive
+trailer seen happy average #movie	#movie	223	negative
+worst screen useless #phone	#phone	493	negative
+excellent trailer maybe average #movie	#movie	450	neutral
+wonderful fantastic update battery #phone	#phone	181	positive
+bad horrible seen model #ai	#ai	338	negative
+fantastic love poll #election	#election	461	positive
+today terrible happy sequel #movie	#movie	245	negative
+actor seen useless angry #movie	#movie	146	negative
+reading match okay love #cricket	#cricket	270	neutral
+horrible update actor awful #movie	#movie	399	negative
+average okay heatwave best #climate	#climate	39	neutral
+wonderful normal awesome model #ai	#ai	471	positive
+seen news amazing captain #cricket	#cricket	139	positive
+worst great camera seen #phone	#phone	335	negative
+battery awesome okay happy #phone	#phone	221	positive
+seen bad battery fantastic #phone	#phone	421	positive
+maybe sequel seen reading #movie	#movie	0	neutral
+actor happy normal terrible #movie	#movie	54	positive
+reading awesome battery love #phone	#phone	95	positive
+bad worst camera update #phone	#phone	263	negative
+screen seen horrible awesome #phone	#phone	438	positive
+carbon normal today best #climate	#climate	14	neutral
+screen news poor awful #phone	#phone	86	negative
+best excellent heatwave #climate	#climate	377	positive
+sequel average amazing love #movie	#movie	303	negative
+trailer love average horrible #movie	#movie	320	negative
+news summit seen #climate	#climate	282	neutral
+bad captain poor maybe #cricket	#cricket	111	negative
+terrible poor heatwave normal #climate	#climate	292	negative
+average bad match worst #cricket	#cricket	44	negative
+reading average update actor #movie	#movie	247	neutral
+love awesome sequel news #movie	#movie	269	positive
+news match disappointed worst #cricket	#cricket	421	negative
+normal vote hate useless #election	#election	48	negative
+excellent awesome wicket seen #cricket	#cricket	172	positive
+battery update horrible angry #phone	#phone	490	negative
+awesome horrible automation #ai	#ai	321	positive
+heatwave terrible normal amazing #climate	#climate	290	positive
+average screen today reading #phone	#phone	3	neutral
+hate model great normal #ai	#ai	437	positive
+poor okay camera awful #phone	#phone	201	negative
+disappointed reading wonderful heatwave #climate	#climate	13	positive
+sequel maybe happy love #movie	#movie	216	positive
+best carbon normal amazing #climate	#climate	398	positive
+today update average captain #cricket	#cricket	497	neutral
+love best normal chatbot #ai	#ai	446	positive
+great worst today match #cricket	#cricket	264	positive
+bad worst trailer reading #movie	#movie	278	negative
+today amazing wicket love #cricket	#cricket	202	positive
+heatwave useless terrible #climate	#climate	199	negative
+horrible wonderful news screen #phone	#phone	236	negative
+poor wicket terrible #cricket	#cricket	224	negative
+today seen wicket news #cricket	#cricket	397	neutral
+happy seen wicket good #cricket	#cricket	249	positive
+maybe horrible screen hate #phone	#phone	385	negative
+angry average chatbot fantastic #ai	#ai	411	negative
+excellent great model update #ai	#ai	230	positive
+automation awful bad #ai	#ai	198	negative
+bad angry wicket today #cricket	#cricket	290	negative
+poll good disappointed today #election	#election	145	positive
+bad horrible carbon news #climate	#climate	254	negative
+hate screen angry #phone	#phone	240	negative
+carbon fantastic normal update #climate	#climate	64	neutral
+sequel news okay #movie	#movie	409	neutral
+actor news excellent update #movie	#movie	78	neutral
+sequel useless news disappointed #movie	#movie	366	negative
+chatbot good okay terrible #ai	#ai	330	positive
+great vote seen normal #election	#election	328	neutral
+useless automation good news #ai	#ai	132	positive
+bad today wicket poor #cricket	#cricket	417	negative
+battery bad angry update #phone	#phone	350	negative
+awful news match awesome #cricket	#cricket	70	negative
+update seen sequel normal #movie	#movie	255	neutral
+angry seen wonderful camera #phone	#phone	112	positive

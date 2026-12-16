@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-Tool Social Trend Mining Dashboard</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--mu:#6b7280;--bd:#e5e7eb;--a:#4f46e5;--p:#16a34a;--n:#dc2626;--u:#9ca3af}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1117;--card:#181b24;--tx:#e8eaf0;--mu:#9aa1b2;--bd:#2a2f3c;--a:#818cf8;--p:#4ade80;--n:#f87171;--u:#6b7280}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+header{padding:20px 16px 4px;max-width:1200px;margin:auto}h1{margin:0;font-size:22px}.sub{color:var(--mu);font-size:13px}
+main{max-width:1200px;margin:auto;padding:12px 16px 40px;display:grid;gap:14px;grid-template-columns:repeat(12,1fr)}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;grid-column:span 12;min-width:0}
+@media(min-width:900px){.s4{grid-column:span 4}.s6{grid-column:span 6}.s8{grid-column:span 8}.s3{grid-column:span 3}}
+h2{font-size:14px;margin:0 0 10px}.k{font-size:26px;font-weight:700}.l{color:var(--mu);font-size:12px}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.t{border:1px solid var(--bd);border-radius:10px;padding:10px}.t b{font-size:15px}.t .v{font-size:20px;font-weight:700;color:var(--a)}
+.badge{font-size:11px;padding:1px 7px;border-radius:99px;background:var(--bd);color:var(--mu)}.ok{background:#16a34a22;color:var(--p)}
+svg{width:100%;height:auto;display:block}text{fill:var(--tx);font-size:11px}.mu{fill:var(--mu)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--bd)}
+.wrap{overflow-x:auto}input,select{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:6px 8px;margin:0 6px 8px 0}
+.chip{display:inline-block;margin:2px;padding:2px 8px;border-radius:99px;background:var(--bd);font-size:12px}
+.note{background:#f59e0b22;border:1px solid #f59e0b66;border-radius:10px;padding:8px 12px;font-size:12px}
+.pos{color:var(--p)}.neg{color:var(--n)}.neu{color:var(--u)}
+</style></head><body>
+<header><h1>Social Media Trend Mining &amp; Sentiment Dashboard</h1><div class="sub" id="sub"></div>
+<div class="note" style="margin-top:10px">Each tool module does the task that tool is listed for. The <b>Native library</b> badge shows whether the real library was installed on the machine that ran the project; the computation itself uses scikit-learn/scipy equivalents.</div></header>
+<main id="m"></main>
+<script>
+const D=/*DATA*/null;const $=s=>document.querySelector(s);const m=$('#m');
+const COL={positive:'var(--p)',negative:'var(--n)',neutral:'var(--u)'};const PAL=['#4f46e5','#16a34a','#f59e0b','#dc2626','#0ea5e9','#a855f7'];
+const card=(cls,title,body)=>{const d=document.createElement('div');d.className='c '+cls;d.innerHTML=(title?`<h2>${title}</h2>`:'')+body;m.appendChild(d);return d};
+$('#sub').textContent=`Data: ${D.source} · generated ${D.generated} · ${D.results.length} tool modules`;
+// KPIs
+const W=D.wrangling,best=D.results.filter(r=>r.metric.includes('accuracy')&&!isNaN(parseFloat(r.value))).sort((a,b)=>parseFloat(b.value)-parseFloat(a.value))[0];
+[['Raw rows',W.raw_rows],['Clean rows',W.clean_rows],['Removed (blank + duplicate)',W.missing_text+W.duplicates],['Best accuracy',best.value+' · '+best.tool]].forEach(([l,v])=>card('s3',null,`<div class="k">${v}</div><div class="l">${l}</div>`));
+// tools
+card('',`Tools used (${D.results.length}) and what each did`,'<div class="tools">'+D.results.map(r=>`<div class="t"><b>${r.tool}</b> <span class="badge ${r.native=='installed'?'ok':''}">Native library: ${r.native}</span><div class="l">${r.task}</div><div class="v">${r.value}</div><div class="l">${r.metric}</div><div style="font-size:12px;margin-top:4px">${r.technique}</div><div class="l">${r.details}</div></div>`).join('')+'</div>');
+// bar chart helper
+function bars(el,items,max,fmt=v=>v){const h=26,w=520;let s=`<svg viewBox="0 0 ${w} ${items.length*h+4}">`;items.forEach((it,i)=>{const bw=Math.max(2,(it.v/max)*(w-250));s+=`<text x="0" y="${i*h+16}" class="mu">${it.k.slice(0,34)}</text><rect x="200" y="${i*h+4}" width="${bw}" height="16" rx="4" fill="${it.c||'var(--a)'}"/><text x="${206+bw}" y="${i*h+16}">${fmt(it.v)}</text>`});return s+'</svg>'}
+card('s6','Classifier accuracy by tool',bars(0,D.models.sort((a,b)=>b.acc-a.acc).map(x=>({k:x.name,v:x.acc})),1,v=>(v*100).toFixed(1)+'%'));
+card('s6','Sentiment distribution',bars(0,Object.entries(D.sentiment).map(([k,v])=>({k,v,c:COL[k]})),Math.max(...Object.values(D.sentiment))));
+// confusion
+const cl=['negative','neutral','positive'],cm=D.confusion,mx=Math.max(...cm.flat());
+card('s4','Confusion matrix (Scikit-Learn LR)',`<svg viewBox="0 0 300 250"><text x="150" y="12" text-anchor="middle" class="mu">predicted</text>`+cm.map((r,i)=>r.map((v,j)=>`<rect x="${70+j*75}" y="${20+i*60}" width="72" height="57" rx="6" fill="#4f46e5" opacity="${.12+.88*v/mx}"/><text x="${106+j*75}" y="${54+i*60}" text-anchor="middle" font-size="14" style="fill:${v/mx>.5?'#fff':'var(--tx)'}">${v}</text>`).join('')).join('')+cl.map((c,i)=>`<text x="${106+i*75}" y="208" text-anchor="middle" class="mu">${c}</text><text x="66" y="${52+i*60}" text-anchor="end" class="mu">${c}</text>`).join('')+'</svg>');
+// trend line chart with toggles
+const ser=D.daily.series,keys=Object.keys(ser),on=new Set(keys);
+const tc=card('s8','Hashtag trends (posts per day, 3-day average)','<div id="tg"></div><div id="tl"></div>');
+function drawT(){const w=640,h=250,L=34,N=D.daily.dates.length;const sm=a=>a.map((_,i)=>{const s=a.slice(Math.max(0,i-2),i+1);return s.reduce((x,y)=>x+y,0)/s.length});
+const vs=keys.filter(k=>on.has(k)).map(k=>[k,sm(ser[k])]);const M=Math.max(1,...vs.flatMap(v=>v[1]));
+let s=`<svg viewBox="0 0 ${w} ${h+20}">`;for(let i=0;i<=4;i++){const y=h-i*h/4;s+=`<line x1="${L}" x2="${w}" y1="${y}" y2="${y}" stroke="var(--bd)"/><text x="0" y="${y+4}" class="mu">${Math.round(M*i/4)}</text>`}
+vs.forEach(([k,v])=>{const c=PAL[keys.indexOf(k)%6];s+=`<polyline fill="none" stroke="${c}" stroke-width="2" points="${v.map((y,i)=>`${L+i*(w-L)/(N-1)},${h-y/M*h}`).join(' ')}"/>`});
+[0,Math.floor(N/2),N-1].forEach(i=>s+=`<text x="${L+i*(w-L)/(N-1)}" y="${h+16}" text-anchor="middle" class="mu">${D.daily.dates[i].slice(5)}</text>`);$('#tl').innerHTML=s+'</svg>'}
+$('#tg').innerHTML=keys.map((k,i)=>`<label class="chip" style="border-left:4px solid ${PAL[i%6]}"><input type="checkbox" checked data-k="${k}" style="margin:0 4px 0 0"> ${k} (z=${D.zscores[k]})</label>`).join('');
+$('#tg').onchange=e=>{e.target.checked?on.add(e.target.dataset.k):on.delete(e.target.dataset.k);drawT()};drawT();
+// topics & pairs
+card('s4','Topics discovered (NMF)',D.nmf.map((t,i)=>`<div><b>Topic ${i+1}</b> <span class="l">${t}</span></div>`).join('')+'<h2 style="margin-top:12px">Frequent word pairs</h2>'+Object.entries(D.pairs).map(([k,v])=>`<span class="chip">${k} · ${v}</span>`).join(''));
+// shogun curve
+const cv=D.curve;card('s4','Shogun: large-scale learning curve',`<svg viewBox="0 0 300 170"><polyline fill="none" stroke="var(--a)" stroke-width="2.5" points="${cv.map((p,i)=>`${30+i*29},${150-(p.acc-.3)/.7*140}`).join(' ')}"/>`+cv.map((p,i)=>`<circle cx="${30+i*29}" cy="${150-(p.acc-.3)/.7*140}" r="3" fill="var(--a)"/>`).join('')+`<text x="150" y="168" text-anchor="middle" class="mu">mini-batches seen (of 10)</text><text x="0" y="14" class="mu">acc</text><text x="${30+9*29}" y="${142-(cv[9].acc-.3)/.7*140}" text-anchor="end">${cv[9].acc}</text></svg>`);
+card('s4','Kernlab: kernel comparison',bars(0,D.kernels.map(k=>({k:k.kernel,v:k.acc})),1,v=>(v*100).toFixed(1)+'%')+`<h2 style="margin-top:10px">Shogun multitask</h2><span class="chip">sentiment ${(D.multitask.sentiment*100).toFixed(1)}%</span><span class="chip">topic ${(D.multitask.topic*100).toFixed(1)}%</span><h2 style="margin-top:10px">PyML one-class</h2><span class="chip">positives accepted ${(D.oneclass.positive_accepted*100).toFixed(1)}%</span><span class="chip">negatives flagged ${(D.oneclass.negative_flagged*100).toFixed(1)}%</span>`);
+// regression scatter
+card('s4','Dlib: kernel ridge regression (sentiment polarity)',`<svg viewBox="0 0 300 220">`+D.regression.map(p=>`<circle cx="${30+(p.pred+1.2)/2.4*260+(Math.random()-.5)*0}" cy="${200-(p.actual+1.2)/2.4*180}" r="2.5" fill="var(--a)" opacity=".45"/>`).join('')+`<text x="150" y="216" text-anchor="middle" class="mu">predicted score</text><text x="0" y="12" class="mu">actual: +1 pos, 0 neu, −1 neg</text></svg>`);
+card('s4','MLPY: top words per class (L1 SVM)',Object.entries(D.words).map(([c,w])=>`<div style="margin-bottom:6px"><b style="color:${COL[c]}">${c}</b><br>${w.map(x=>`<span class="chip">${x}</span>`).join('')}</div>`).join(''));
+card('s4','Orange: k-means clusters',`<div class="wrap"><table><tr><th>#</th><th>Size</th><th>Main topic</th><th>Purity</th></tr>${D.clusters.map(c=>`<tr><td>${c.cluster}</td><td>${c.size}</td><td>${c.main_topic}</td><td>${c.purity}</td></tr>`).join('')}</table></div>`);
+// explorer
+const ex=card('','Tweet explorer (120 sample rows)',`<input id="q" placeholder="Search text…"><select id="f"><option value="">All sentiments</option><option>positive</option><option>neutral</option><option>negative</option></select><div class="wrap"><table id="tb"></table></div>`);
+function rows(){const q=$('#q').value.toLowerCase(),f=$('#f').value;$('#tb').innerHTML='<tr><th>Time</th><th>Text</th><th>Sentiment</th><th>Topic</th><th>Likes</th></tr>'+D.sample.filter(r=>(!f||r.label==f)&&r.text.toLowerCase().includes(q)).slice(0,40).map(r=>`<tr><td>${r.timestamp.slice(0,16)}</td><td>${r.text.replace(/</g,'&lt;')}</td><td class="${r.label.slice(0,3)}">${r.label}</td><td>${r.topic}</td><td>${r.likes}</td></tr>`).join('')}
+$('#q').oninput=rows;$('#f').onchange=rows;rows();
+</script></body></html>
